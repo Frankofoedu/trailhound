@@ -40,6 +40,11 @@ input[type=range]{flex:1;accent-color:#2f6b3a}
 .bar{height:4px;background:#e8eee4;border-radius:2px;margin-top:6px;overflow:hidden}
 .bar i{display:block;height:100%;background:#4a8a52}
 .foot{padding:7px 14px;border-top:1px solid #dde5d8;font-size:11px;color:#5b6b56}
+.ico{background:none;border:0;font-size:16px;cursor:pointer;padding:2px 4px;line-height:1}
+.stars{font-size:20px;letter-spacing:2px;cursor:pointer;user-select:none}
+.stars span{color:#cfd8c9}
+.stars span.on{color:#e0a300}
+#dnote{width:100%;min-height:52px;border:1px solid #cdd8c7;border-radius:8px;padding:8px;font:13px/1.35 inherit;margin-top:6px;resize:vertical}
 #map{flex:1;min-width:0}
 #detail{position:fixed;right:16px;top:16px;width:340px;max-height:calc(100% - 32px);overflow:auto;background:#fff;border:1px solid #dde5d8;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.12);padding:14px;z-index:20}
 #detail[hidden]{display:none}
@@ -82,7 +87,7 @@ input[type=range]{flex:1;accent-color:#2f6b3a}
     </header>
     <div id="filters"></div>
     <div id="list"></div>
-    <div class="foot">build 14 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
+    <div class="foot">build 15 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
   </aside>
   <div id="map"></div>
   <div id="detail" hidden></div>
@@ -102,7 +107,16 @@ map.addControl(new maplibregl.GeolocateControl({ positionOptions: { enableHighAc
 } catch (e) { console.warn('map init failed', e); }
 
 let tracks = [], selected = null, allFeatures = [], byId = {};
-const F = { diff: new Set(), route: new Set(), feat: new Set(), paved: false, dog: false };
+const LS = 'trailhound:v1';
+let mine = {};
+try { mine = JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) { mine = {}; }
+mine.saved = mine.saved || {}; mine.done = mine.done || {}; mine.rating = mine.rating || {}; mine.notes = mine.notes || {};
+function persist(){ try { localStorage.setItem(LS, JSON.stringify(mine)); } catch (e) {} }
+function isSaved(id){ return !!mine.saved[id]; }
+function isDone(id){ return !!mine.done[id]; }
+function toggleSave(id){ if (mine.saved[id]) delete mine.saved[id]; else mine.saved[id] = Date.now(); persist(); }
+function toggleDone(id){ if (mine.done[id]) delete mine.done[id]; else mine.done[id] = Date.now(); persist(); }
+const F = { diff: new Set(), route: new Set(), feat: new Set(), paved: false, dog: false, my: null };
 const LIMITS = { km: 100, up: 1000 };
 const state = { km: 100, up: 1000, maxDist: 0, pos: null, county: '', sort: 'name', shown: 60 }; const PAGE = 60;
 const NAMES = { forest:'Forest', lake:'Lake', river:'River', waterfall:'Waterfall', views:'Views', beach:'Beach', cave:'Cave', historic:'Historic', pub:'Pub', park:'Park', hot_spring:'Hot springs' };
@@ -196,7 +210,8 @@ function build(){
     sec('Length up to <span id="kmv">' + state.km + '</span> km', '<div class="range"><input type="range" id="km" min="1" max="' + state.km + '" value="' + state.km + '"></div>') +
     (hasElev ? sec('Elevation gain up to <span id="upv">' + state.up + '</span> m', '<div class="range"><input type="range" id="up" min="0" max="' + state.up + '" step="25" value="' + state.up + '"></div>') : sec('Elevation gain', '<div class="meta">waiting for elevation data</div>')) +
     sec('Features', '<div class="chips">' + feats.map(f => chip('feat', f, NAMES[f] || f, featCount[f])).join('') + '</div>') +
-    sec('Access', '<div class="chips"><button class="chip' + (F.paved ? ' on' : '') + '" data-k="paved">Paved only</button><button class="chip' + (F.dog ? ' on' : '') + '" data-k="dog">Dog friendly</button></div>');
+    sec('My trails', '<div class="chips">' + [['saved','Saved'],['unsaved','Not saved'],['done','Completed'],['undone','Not completed']].map(x => '<button class="chip' + (F.my === x[0] ? ' on' : '') + '" data-k="my" data-v="' + x[0] + '">' + x[1] + '</button>').join('') + '</div>') +
+sec('Access', '<div class="chips"><button class="chip' + (F.paved ? ' on' : '') + '" data-k="paved">Paved only</button><button class="chip' + (F.dog ? ' on' : '') + '" data-k="dog">Dog friendly</button></div>');
 
   document.getElementById('county').onchange = e => { state.county = e.target.value; render(); };
   document.getElementById('sort').onchange = e => { state.sort = e.target.value; render(); };
@@ -236,6 +251,10 @@ function pass(t){
   const q = document.getElementById('q').value.toLowerCase().trim();
   if (q && !(t.name || '').toLowerCase().includes(q)) return false;
   if (state.county && t.county !== state.county) return false;
+if (F.my === 'saved' && !isSaved(t.id)) return false;
+if (F.my === 'unsaved' && isSaved(t.id)) return false;
+if (F.my === 'done' && !isDone(t.id)) return false;
+if (F.my === 'undone' && isDone(t.id)) return false;
   if (F.diff.size && !F.diff.has(t.difficulty || 'unknown')) return false;
   if (F.route.size && !F.route.has(t.route_type)) return false;
   if (t.distance_km > state.km) return false;
@@ -264,8 +283,9 @@ function render(){
     c.className = 'card' + (selected === t.id ? ' sel' : '');
     const tags = t.features.slice(0, 6).map(f => '<span class="tag">' + (NAMES[f] || f) + '</span>').join('');
     c.innerHTML =
-      '<div class="row"><div class="name">' + (t.name || 'Unnamed route') + '</div>' +
-      (t.difficulty ? '<div class="badge b-' + t.difficulty + '">' + t.difficulty + '</div>' : '') + '</div>' +
+      '<div class="row"><div class="name">' + (t.name || 'Unnamed route') + '</div><div style="display:flex;gap:4px;align-items:center">' +
+      (t.difficulty ? '<div class="badge b-' + t.difficulty + '">' + t.difficulty + '</div>' : '') +
+      '<button class="ico" data-save="' + t.id + '" title="Save">' + (isSaved(t.id) ? '♥' : '♡') + '</button></div></div>' +
       '<div class="meta">' + t.distance_km + ' km · ' + (t.elevation_gain_m != null ? '+' + t.elevation_gain_m + ' m' : 'elev n/a') + ' · ' + Math.round(t.wooded_share * 100) + '% wooded · ' + t.route_type.replace(/-/g, ' ') + (t.county ? ' · ' + t.county : '') + (distTo(t) !== null ? ' · ' + distTo(t).toFixed(1) + ' km away' : '') + '</div>' +
       '<div class="tags">' + tags + '</div>' +
       '<div class="bar"><i style="width:' + Math.round(t.wooded_share * 100) + '%"></i></div>';
@@ -333,7 +353,13 @@ function openDetail(t){
       '<a class="btn wide" href="' + gm + '" target="_blank" rel="noopener">Directions</a>' +
       '<a class="btn wide" href="data/' + t.file + '" download>GPX</a>' +
     '</div>' +
-    '<div id="dphotos"></div>' +
+    '<div class="dacts">' +
+'<button class="btn wide" id="dsave">' + (isSaved(t.id) ? '♥ Saved' : '♡ Save') + '</button>' +
+'<button class="btn wide" id="ddone">' + (isDone(t.id) ? '✓ Completed' : 'Mark done') + '</button>' +
+'</div>' +
+'<div class="dsec">Your rating</div><div class="stars" id="dstars">' + [1,2,3,4,5].map(n => '<span data-n="' + n + '" class="' + ((mine.rating[t.id] || 0) >= n ? 'on' : '') + '">★</span>').join('') + '</div>' +
+'<div class="dsec">Your notes</div><textarea id="dnote" placeholder="Private notes about this trail">' + (mine.notes[t.id] || '') + '</textarea>' +
+'<div id="dphotos"></div>' +
     '<div class="dsec">Features</div>' +
     '<div class="tags">' + (t.features.length ? t.features.map(f => '<span class="tag">' + (NAMES[f] || f) + '</span>').join('') : '<span class="meta">none detected</span>') + '</div>' +
     '<div class="dnote">Directions opens Google Maps to the trailhead. Start hike records your GPS here and saves a GPX when you finish — no download needed. Keep this tab open and the screen on: mobile browsers pause GPS when backgrounded. For a guaranteed all-day recording you need the native app.</div>';
@@ -341,6 +367,15 @@ function openDetail(t){
   document.getElementById('dclose').onclick = () => { d.hidden = true; };
   document.getElementById('drec').onclick = () => startRec(t);
   loadPhotos(t);
+  const sv = document.getElementById('dsave'), dn = document.getElementById('ddone');
+  sv.onclick = () => { toggleSave(t.id); openDetail(t); };
+  dn.onclick = () => { toggleDone(t.id); openDetail(t); };
+  document.getElementById('dstars').onclick = (e) => {
+    const n = e.target.dataset.n; if (!n) return;
+    mine.rating[t.id] = +n; persist(); openDetail(t);
+  };
+  const nt = document.getElementById('dnote');
+  nt.onchange = () => { mine.notes[t.id] = nt.value; persist(); };
 }
 
 async function loadPhotos(t){
@@ -433,7 +468,8 @@ function onChipClick(e){
   const k = b.dataset.k, v = b.dataset.v;
   if (!k) return;
   if (k === 'dist') { const n = +v; state.maxDist = state.maxDist === n ? 0 : n; state.shown = PAGE; build(); render(); return; }
-  if (k === 'paved') F.paved = !F.paved;
+  if (k === 'my') { F.my = F.my === v ? null : v; build(); render(); return; }
+if (k === 'paved') F.paved = !F.paved;
   else if (k === 'dog') F.dog = !F.dog;
   else F[k].has(v) ? F[k].delete(v) : F[k].add(v);
   b.classList.toggle('on');
@@ -441,6 +477,13 @@ function onChipClick(e){
   render();
 }
 document.getElementById('filters').addEventListener('click', onChipClick);
+document.getElementById('list').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-save]');
+  if (!b) return;
+  e.stopPropagation();
+  toggleSave(b.dataset.save);
+  render();
+});
 document.getElementById('q').addEventListener('input', () => { state.shown = PAGE; render(); });
 </script>
 </body>
