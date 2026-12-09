@@ -40,6 +40,8 @@ input[type=range]{flex:1;accent-color:#2f6b3a}
 .bar{height:4px;background:#e8eee4;border-radius:2px;margin-top:6px;overflow:hidden}
 .bar i{display:block;height:100%;background:#4a8a52}
 .foot{padding:7px 14px;border-top:1px solid #dde5d8;font-size:11px;color:#5b6b56}
+.place{display:flex;gap:6px;margin-top:6px}
+.place input{flex:1;padding:8px 10px;border:1px solid #cdd8c7;border-radius:9px;font-size:14px}
 .ico{background:none;border:0;font-size:16px;cursor:pointer;padding:2px 4px;line-height:1}
 .stars{font-size:20px;letter-spacing:2px;cursor:pointer;user-select:none}
 .stars span{color:#cfd8c9}
@@ -84,10 +86,11 @@ input[type=range]{flex:1;accent-color:#2f6b3a}
       <h1>Trailhound</h1>
       <div class="sub" id="count">loading…</div>
       <input id="q" placeholder="Search trail name" autocomplete="off">
+<div class="place"><input id="place" placeholder="Go to a place, e.g. Killarney" autocomplete="off"><button id="goplace" class="chip">Go</button></div>
     </header>
     <div id="filters"></div>
     <div id="list"></div>
-    <div class="foot">build 15 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
+    <div class="foot">build 16 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
   </aside>
   <div id="map"></div>
   <div id="detail" hidden></div>
@@ -175,11 +178,28 @@ async function loadRoutes(){
   } catch (e) { console.warn('routes geojson failed', e); }
 }
 
+async function goPlace(){
+  const q = document.getElementById('place').value.trim();
+  if (!q) return;
+  const c = document.getElementById('count');
+  c.textContent = 'searching ' + q + '…';
+  try {
+    const r = await fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=ie&q=' + encodeURIComponent(q));
+    const j = await r.json();
+    if (!j.length) { c.textContent = 'place not found: ' + q; return; }
+    state.pos = [+j[0].lat, +j[0].lon];
+    state.originLabel = (j[0].display_name || q).split(',')[0];
+    if (map) map.flyTo({ center: [state.pos[1], state.pos[0]], zoom: 11 });
+    build(); render();
+  } catch (e) { c.textContent = 'place lookup failed'; }
+}
+
 function autoLocate(){
   if (!navigator.geolocation) return;
   navigator.geolocation.getCurrentPosition(
     p => {
       state.pos = [p.coords.latitude, p.coords.longitude];
+      state.originLabel = 'your location';
       if (map) map.flyTo({ center: [state.pos[1], state.pos[0]], zoom: 11, duration: 900 });
       build(); render();
     },
@@ -238,6 +258,7 @@ function locate(){
   navigator.geolocation.getCurrentPosition(
     p => {
       state.pos = [p.coords.latitude, p.coords.longitude];
+      state.originLabel = 'your location';
       if (map) map.flyTo({ center: [state.pos[1], state.pos[0]], zoom: 11 });
       build(); render();
     },
@@ -274,7 +295,7 @@ function render(){
   else if (s === 'len') list.sort((a, b) => b.distance_km - a.distance_km);
   else if (s === 'up') list.sort((a, b) => (b.elevation_gain_m || -1) - (a.elevation_gain_m || -1));
   else list.sort((a, b) => (a.name || '').localeCompare(b.name || ''));
-  document.getElementById('count').textContent = list.length + ' trails';
+  document.getElementById('count').textContent = list.length + ' trails' + (state.originLabel ? ' near ' + state.originLabel : '');
   const el = document.getElementById('list');
   el.innerHTML = list.length ? '' : '<div style="padding:20px;color:#5b6b56">Nothing matches. Loosen a filter.</div>';
   const page = list.slice(0, state.shown);
@@ -485,6 +506,8 @@ document.getElementById('list').addEventListener('click', (e) => {
   render();
 });
 document.getElementById('q').addEventListener('input', () => { state.shown = PAGE; render(); });
+document.getElementById('goplace').onclick = goPlace;
+document.getElementById('place').addEventListener('keydown', e => { if (e.key === 'Enter') goPlace(); });
 </script>
 </body>
 </html>
