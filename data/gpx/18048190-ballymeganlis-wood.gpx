@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Ballymeganlis Wood</name><desc>OSM relation 18048190; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Ballymeganlis Wood</name><type>foot</type><trkseg>
+      <trkpt lat="54.419105" lon="-6.145471"></trkpt>
+      <trkpt lat="54.419178" lon="-6.145470"></trkpt>
+      <trkpt lat="54.419295" lon="-6.145486"></trkpt>
+      <trkpt lat="54.419566" lon="-6.145541"></trkpt>
+      <trkpt lat="54.419620" lon="-6.145580"></trkpt>
+      <trkpt lat="54.419684" lon="-6.147038"></trkpt>
+      <trkpt lat="54.419699" lon="-6.147551"></trkpt>
+      <trkpt lat="54.419689" lon="-6.147933"></trkpt>
+      <trkpt lat="54.419688" lon="-6.147978"></trkpt>
+      <trkpt lat="54.419674" lon="-6.148291"></trkpt>
+      <trkpt lat="54.419642" lon="-6.148417"></trkpt>
+      <trkpt lat="54.419578" lon="-6.148516"></trkpt>
+      <trkpt lat="54.419560" lon="-6.148425"></trkpt>
+      <trkpt lat="54.419579" lon="-6.148286"></trkpt>
+      <trkpt lat="54.419619" lon="-6.148028"></trkpt>
+      <trkpt lat="54.419689" lon="-6.147933"></trkpt>
+      <trkpt lat="54.419684" lon="-6.147038"></trkpt>
+      <trkpt lat="54.419386" lon="-6.146607"></trkpt>
+      <trkpt lat="54.419321" lon="-6.146552"></trkpt>
+      <trkpt lat="54.419255" lon="-6.146502"></trkpt>
+      <trkpt lat="54.419153" lon="-6.146464"></trkpt>
+      <trkpt lat="54.419107" lon="-6.146459"></trkpt>
+      <trkpt lat="54.419046" lon="-6.146457"></trkpt>
+  </trkseg></trk></gpx>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Yelverton Lane</name><desc>OSM relation 15831936; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Yelverton Lane</name><type>foot</type><trkseg>
+      <trkpt lat="54.065935" lon="-6.150971"></trkpt>
+      <trkpt lat="54.065976" lon="-6.151117"></trkpt>
+      <trkpt lat="54.066028" lon="-6.151510"></trkpt>
+      <trkpt lat="54.066023" lon="-6.151905"></trkpt>
+      <trkpt lat="54.066018" lon="-6.152266"></trkpt>
+      <trkpt lat="54.066018" lon="-6.152318"></trkpt>
+      <trkpt lat="54.066018" lon="-6.152440"></trkpt>
+      <trkpt lat="54.066019" lon="-6.152512"></trkpt>
+      <trkpt lat="54.066059" lon="-6.152596"></trkpt>
+      <trkpt lat="54.066144" lon="-6.152753"></trkpt>
+      <trkpt lat="54.066225" lon="-6.152890"></trkpt>
+      <trkpt lat="54.066299" lon="-6.152927"></trkpt>
+      <trkpt lat="54.066330" lon="-6.152936"></trkpt>
+      <trkpt lat="54.066395" lon="-6.152990"></trkpt>
+      <trkpt lat="54.066518" lon="-6.153093"></trkpt>
+      <trkpt lat="54.066622" lon="-6.153173"></trkpt>
+      <trkpt lat="54.066703" lon="-6.153236"></trkpt>
+      <trkpt lat="54.066801" lon="-6.153377"></trkpt>
+      <trkpt lat="54.066854" lon="-6.153473"></trkpt>
+      <trkpt lat="54.066901" lon="-6.153557"></trkpt>
+      <trkpt lat="54.066929" lon="-6.153664"></trkpt>
+      <trkpt lat="54.066942" lon="-6.153860"></trkpt>
+      <trkpt lat="54.066945" lon="-6.153964"></trkpt>
+      <trkpt lat="54.066952" lon="-6.154050"></trkpt>
+      <trkpt lat="54.066984" lon="-6.154108"></trkpt>
+      <trkpt lat="54.067071" lon="-6.154154"></trkpt>
+      <trkpt lat="54.067197" lon="-6.154148"></trkpt>
+      <trkpt lat="54.067482" lon="-6.154188"></trkpt>
+      <trkpt lat="54.067860" lon="-6.154259"></trkpt>
+      <trkpt lat="54.068040" lon="-6.154273"></trkpt>
+      <trkpt lat="54.068245" lon="-6.154304"></trkpt>
+      <trkpt lat="54.068443" lon="-6.154307"></trkpt>
+      <trkpt lat="54.068714" lon="-6.154311"></trkpt>
+      <trkpt lat="54.068919" lon="-6.154314"></trkpt>
+      <trkpt lat="54.069120" lon="-6.154317"></trkpt>
+      <trkpt lat="54.069212" lon="-6.154348"></trkpt>
+      <trkpt lat="54.069576" lon="-6.154238"></trkpt>
+      <trkpt lat="54.070264" lon="-6.154010"></trkpt>
+      <trkpt lat="54.070708" lon="-6.153862"></trkpt>
+  </trkseg></trk></gpx>

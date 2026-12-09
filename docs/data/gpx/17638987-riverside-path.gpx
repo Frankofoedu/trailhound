@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Riverside Path</name><desc>OSM relation 17638987; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Riverside Path</name><type>foot</type><trkseg>
+      <trkpt lat="54.756867" lon="-6.319242"></trkpt>
+      <trkpt lat="54.756916" lon="-6.319253"></trkpt>
+      <trkpt lat="54.756949" lon="-6.319265"></trkpt>
+      <trkpt lat="54.757135" lon="-6.319414"></trkpt>
+      <trkpt lat="54.757112" lon="-6.319600"></trkpt>
+      <trkpt lat="54.757123" lon="-6.319644"></trkpt>
+      <trkpt lat="54.757073" lon="-6.319943"></trkpt>
+      <trkpt lat="54.757047" lon="-6.319995"></trkpt>
+      <trkpt lat="54.756996" lon="-6.320060"></trkpt>
+      <trkpt lat="54.756881" lon="-6.320121"></trkpt>
+      <trkpt lat="54.756814" lon="-6.320148"></trkpt>
+      <trkpt lat="54.756617" lon="-6.320169"></trkpt>
+      <trkpt lat="54.756415" lon="-6.320100"></trkpt>
+      <trkpt lat="54.755944" lon="-6.319968"></trkpt>
+      <trkpt lat="54.755592" lon="-6.319885"></trkpt>
+      <trkpt lat="54.755439" lon="-6.319855"></trkpt>
+      <trkpt lat="54.755433" lon="-6.319854"></trkpt>
+      <trkpt lat="54.755078" lon="-6.319828"></trkpt>
+      <trkpt lat="54.754790" lon="-6.319856"></trkpt>
+      <trkpt lat="54.754336" lon="-6.319870"></trkpt>
+      <trkpt lat="54.753982" lon="-6.319810"></trkpt>
+      <trkpt lat="54.753696" lon="-6.319679"></trkpt>
+      <trkpt lat="54.753223" lon="-6.319515"></trkpt>
+      <trkpt lat="54.752991" lon="-6.319465"></trkpt>
+      <trkpt lat="54.752580" lon="-6.319386"></trkpt>
+      <trkpt lat="54.752039" lon="-6.319161"></trkpt>
+      <trkpt lat="54.751989" lon="-6.319133"></trkpt>
+      <trkpt lat="54.751399" lon="-6.318857"></trkpt>
+      <trkpt lat="54.750835" lon="-6.318536"></trkpt>
+      <trkpt lat="54.750707" lon="-6.318263"></trkpt>
+      <trkpt lat="54.750609" lon="-6.318083"></trkpt>
+      <trkpt lat="54.750361" lon="-6.317914"></trkpt>
+      <trkpt lat="54.750183" lon="-6.317795"></trkpt>
+      <trkpt lat="54.750021" lon="-6.317795"></trkpt>
+      <trkpt lat="54.749745" lon="-6.317827"></trkpt>
+      <trkpt lat="54.749643" lon="-6.317885"></trkpt>
+      <trkpt lat="54.749605" lon="-6.317884"></trkpt>
+      <trkpt lat="54.749478" lon="-6.317878"></trkpt>
+      <trkpt lat="54.749410" lon="-6.317843"></trkpt>
+      <trkpt lat="54.749237" lon="-6.317908"></trkpt>
+  </trkseg></trk></gpx>

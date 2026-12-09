@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Waddel&amp;apos;s Hill</name><desc>OSM relation 21472456; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Waddel&amp;apos;s Hill</name><type>foot</type><trkseg>
+      <trkpt lat="54.532235" lon="-5.704562"></trkpt>
+      <trkpt lat="54.532283" lon="-5.704283"></trkpt>
+      <trkpt lat="54.532314" lon="-5.703980"></trkpt>
+      <trkpt lat="54.532320" lon="-5.703684"></trkpt>
+      <trkpt lat="54.532294" lon="-5.703310"></trkpt>
+      <trkpt lat="54.532152" lon="-5.701911"></trkpt>
+      <trkpt lat="54.532099" lon="-5.701327"></trkpt>
+      <trkpt lat="54.532092" lon="-5.701203"></trkpt>
+      <trkpt lat="54.532089" lon="-5.701147"></trkpt>
+      <trkpt lat="54.532074" lon="-5.700892"></trkpt>
+      <trkpt lat="54.532071" lon="-5.700438"></trkpt>
+      <trkpt lat="54.532071" lon="-5.700389"></trkpt>
+      <trkpt lat="54.532083" lon="-5.699835"></trkpt>
+      <trkpt lat="54.532112" lon="-5.699386"></trkpt>
+      <trkpt lat="54.532175" lon="-5.698899"></trkpt>
+      <trkpt lat="54.532185" lon="-5.698762"></trkpt>
+      <trkpt lat="54.532197" lon="-5.698616"></trkpt>
+  </trkseg></trk></gpx>

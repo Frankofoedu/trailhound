@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Waterville Promenade</name><desc>OSM relation 1800601; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Waterville Promenade</name><type>hiking</type><trkseg>
+      <trkpt lat="51.825738" lon="-10.171974"></trkpt>
+      <trkpt lat="51.825730" lon="-10.172377"></trkpt>
+      <trkpt lat="51.825717" lon="-10.172428"></trkpt>
+      <trkpt lat="51.825717" lon="-10.172428"></trkpt>
+      <trkpt lat="51.825708" lon="-10.172461"></trkpt>
+      <trkpt lat="51.825626" lon="-10.172460"></trkpt>
+      <trkpt lat="51.825460" lon="-10.172383"></trkpt>
+      <trkpt lat="51.825263" lon="-10.172289"></trkpt>
+      <trkpt lat="51.825097" lon="-10.172255"></trkpt>
+      <trkpt lat="51.824924" lon="-10.172202"></trkpt>
+      <trkpt lat="51.824782" lon="-10.172161"></trkpt>
+      <trkpt lat="51.824480" lon="-10.172084"></trkpt>
+      <trkpt lat="51.824069" lon="-10.171987"></trkpt>
+      <trkpt lat="51.823723" lon="-10.171957"></trkpt>
+      <trkpt lat="51.823364" lon="-10.171963"></trkpt>
+      <trkpt lat="51.823311" lon="-10.171978"></trkpt>
+      <trkpt lat="51.823311" lon="-10.171978"></trkpt>
+      <trkpt lat="51.823256" lon="-10.172113"></trkpt>
+      <trkpt lat="51.823199" lon="-10.172210"></trkpt>
+      <trkpt lat="51.823055" lon="-10.172387"></trkpt>
+      <trkpt lat="51.822934" lon="-10.172501"></trkpt>
+      <trkpt lat="51.822786" lon="-10.172597"></trkpt>
+  </trkseg></trk></gpx>

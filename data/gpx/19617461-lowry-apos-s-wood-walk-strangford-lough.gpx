@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Lowry&amp;apos;s Wood Walk, Strangford Lough</name><desc>OSM relation 19617461; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Lowry&amp;apos;s Wood Walk, Strangford Lough</name><type>foot</type><trkseg>
+      <trkpt lat="54.670970" lon="-5.582119"></trkpt>
+      <trkpt lat="54.670917" lon="-5.582131"></trkpt>
+      <trkpt lat="54.670917" lon="-5.582131"></trkpt>
+      <trkpt lat="54.670932" lon="-5.582058"></trkpt>
+      <trkpt lat="54.670897" lon="-5.582001"></trkpt>
+      <trkpt lat="54.670800" lon="-5.581791"></trkpt>
+      <trkpt lat="54.670737" lon="-5.581422"></trkpt>
+      <trkpt lat="54.670730" lon="-5.581352"></trkpt>
+      <trkpt lat="54.670697" lon="-5.581053"></trkpt>
+      <trkpt lat="54.670665" lon="-5.580692"></trkpt>
+      <trkpt lat="54.670629" lon="-5.580481"></trkpt>
+      <trkpt lat="54.670578" lon="-5.580434"></trkpt>
+      <trkpt lat="54.670445" lon="-5.580443"></trkpt>
+      <trkpt lat="54.670301" lon="-5.580449"></trkpt>
+      <trkpt lat="54.670200" lon="-5.580474"></trkpt>
+      <trkpt lat="54.670103" lon="-5.580524"></trkpt>
+      <trkpt lat="54.670103" lon="-5.580524"></trkpt>
+      <trkpt lat="54.670042" lon="-5.580923"></trkpt>
+      <trkpt lat="54.669963" lon="-5.581240"></trkpt>
+      <trkpt lat="54.669920" lon="-5.581527"></trkpt>
+      <trkpt lat="54.669894" lon="-5.581994"></trkpt>
+      <trkpt lat="54.669941" lon="-5.582417"></trkpt>
+      <trkpt lat="54.669988" lon="-5.582759"></trkpt>
+      <trkpt lat="54.670071" lon="-5.583177"></trkpt>
+      <trkpt lat="54.670049" lon="-5.583444"></trkpt>
+      <trkpt lat="54.669974" lon="-5.583762"></trkpt>
+      <trkpt lat="54.669963" lon="-5.583986"></trkpt>
+      <trkpt lat="54.669963" lon="-5.583986"></trkpt>
+      <trkpt lat="54.670183" lon="-5.584123"></trkpt>
+      <trkpt lat="54.670424" lon="-5.584272"></trkpt>
+      <trkpt lat="54.670578" lon="-5.584360"></trkpt>
+      <trkpt lat="54.670744" lon="-5.584422"></trkpt>
+      <trkpt lat="54.670892" lon="-5.584466"></trkpt>
+      <trkpt lat="54.670917" lon="-5.584391"></trkpt>
+      <trkpt lat="54.670928" lon="-5.584160"></trkpt>
+      <trkpt lat="54.670928" lon="-5.583737"></trkpt>
+      <trkpt lat="54.670928" lon="-5.583351"></trkpt>
+      <trkpt lat="54.670928" lon="-5.582959"></trkpt>
+      <trkpt lat="54.670928" lon="-5.582380"></trkpt>
+      <trkpt lat="54.670917" lon="-5.582131"></trkpt>
+      <trkpt lat="54.670917" lon="-5.582131"></trkpt>
+      <trkpt lat="54.670970" lon="-5.582119"></trkpt>
+  </trkseg></trk></gpx>

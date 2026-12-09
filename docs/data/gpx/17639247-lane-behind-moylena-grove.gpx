@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Lane behind Moylena Grove</name><desc>OSM relation 17639247; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Lane behind Moylena Grove</name><type>foot</type><trkseg>
+      <trkpt lat="54.708125" lon="-6.215854"></trkpt>
+      <trkpt lat="54.708140" lon="-6.215913"></trkpt>
+      <trkpt lat="54.708144" lon="-6.215930"></trkpt>
+      <trkpt lat="54.708356" lon="-6.216774"></trkpt>
+      <trkpt lat="54.708560" lon="-6.216979"></trkpt>
+      <trkpt lat="54.708560" lon="-6.216979"></trkpt>
+      <trkpt lat="54.708643" lon="-6.216899"></trkpt>
+      <trkpt lat="54.708787" lon="-6.216925"></trkpt>
+      <trkpt lat="54.709331" lon="-6.216970"></trkpt>
+      <trkpt lat="54.709331" lon="-6.216970"></trkpt>
+      <trkpt lat="54.710462" lon="-6.217015"></trkpt>
+      <trkpt lat="54.710462" lon="-6.217015"></trkpt>
+      <trkpt lat="54.710578" lon="-6.217020"></trkpt>
+      <trkpt lat="54.710663" lon="-6.217023"></trkpt>
+      <trkpt lat="54.710716" lon="-6.217030"></trkpt>
+      <trkpt lat="54.711036" lon="-6.217094"></trkpt>
+      <trkpt lat="54.711121" lon="-6.217140"></trkpt>
+      <trkpt lat="54.711297" lon="-6.217276"></trkpt>
+      <trkpt lat="54.711390" lon="-6.217445"></trkpt>
+  </trkseg></trk></gpx>

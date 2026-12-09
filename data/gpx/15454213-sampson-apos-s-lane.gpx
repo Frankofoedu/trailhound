@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Sampson&amp;apos;s Lane</name><desc>OSM relation 15454213; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Sampson&amp;apos;s Lane</name><type>foot</type><trkseg>
+      <trkpt lat="54.320683" lon="-5.703899"></trkpt>
+      <trkpt lat="54.320740" lon="-5.704008"></trkpt>
+      <trkpt lat="54.320765" lon="-5.704057"></trkpt>
+      <trkpt lat="54.321004" lon="-5.704560"></trkpt>
+      <trkpt lat="54.321088" lon="-5.704720"></trkpt>
+      <trkpt lat="54.321334" lon="-5.705091"></trkpt>
+      <trkpt lat="54.321587" lon="-5.705424"></trkpt>
+      <trkpt lat="54.321808" lon="-5.705686"></trkpt>
+      <trkpt lat="54.321961" lon="-5.705883"></trkpt>
+      <trkpt lat="54.322145" lon="-5.706122"></trkpt>
+      <trkpt lat="54.322145" lon="-5.706122"></trkpt>
+      <trkpt lat="54.322368" lon="-5.706339"></trkpt>
+      <trkpt lat="54.322661" lon="-5.706640"></trkpt>
+      <trkpt lat="54.322875" lon="-5.706862"></trkpt>
+      <trkpt lat="54.323002" lon="-5.707032"></trkpt>
+      <trkpt lat="54.323045" lon="-5.707118"></trkpt>
+      <trkpt lat="54.323121" lon="-5.707209"></trkpt>
+      <trkpt lat="54.323254" lon="-5.707417"></trkpt>
+      <trkpt lat="54.323362" lon="-5.707600"></trkpt>
+      <trkpt lat="54.323563" lon="-5.707962"></trkpt>
+      <trkpt lat="54.323708" lon="-5.708157"></trkpt>
+  </trkseg></trk></gpx>

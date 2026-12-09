@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Woodland Loop</name><desc>OSM relation 18001573; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Woodland Loop</name><type>foot</type><trkseg>
+      <trkpt lat="53.064698" lon="-6.040630"></trkpt>
+      <trkpt lat="53.064519" lon="-6.040890"></trkpt>
+      <trkpt lat="53.064427" lon="-6.041249"></trkpt>
+      <trkpt lat="53.064191" lon="-6.041633"></trkpt>
+      <trkpt lat="53.064067" lon="-6.042222"></trkpt>
+      <trkpt lat="53.063996" lon="-6.042717"></trkpt>
+      <trkpt lat="53.063948" lon="-6.042839"></trkpt>
+      <trkpt lat="53.063861" lon="-6.042880"></trkpt>
+      <trkpt lat="53.063746" lon="-6.042871"></trkpt>
+      <trkpt lat="53.063573" lon="-6.042853"></trkpt>
+      <trkpt lat="53.064813" lon="-6.042246"></trkpt>
+      <trkpt lat="53.064790" lon="-6.042027"></trkpt>
+      <trkpt lat="53.064771" lon="-6.041433"></trkpt>
+      <trkpt lat="53.064698" lon="-6.040630"></trkpt>
+      <trkpt lat="53.064813" lon="-6.042246"></trkpt>
+      <trkpt lat="53.064934" lon="-6.042356"></trkpt>
+      <trkpt lat="53.064932" lon="-6.042948"></trkpt>
+      <trkpt lat="53.064847" lon="-6.043356"></trkpt>
+      <trkpt lat="53.064873" lon="-6.043595"></trkpt>
+      <trkpt lat="53.065044" lon="-6.044189"></trkpt>
+      <trkpt lat="53.065150" lon="-6.044437"></trkpt>
+      <trkpt lat="53.065177" lon="-6.044553"></trkpt>
+      <trkpt lat="53.065161" lon="-6.044757"></trkpt>
+      <trkpt lat="53.065209" lon="-6.044961"></trkpt>
+      <trkpt lat="53.065108" lon="-6.045227"></trkpt>
+      <trkpt lat="53.065033" lon="-6.045475"></trkpt>
+      <trkpt lat="53.064964" lon="-6.045803"></trkpt>
+      <trkpt lat="53.064948" lon="-6.046069"></trkpt>
+      <trkpt lat="53.064990" lon="-6.046202"></trkpt>
+      <trkpt lat="53.065108" lon="-6.046343"></trkpt>
+      <trkpt lat="53.065214" lon="-6.047106"></trkpt>
+      <trkpt lat="53.065258" lon="-6.048012"></trkpt>
+      <trkpt lat="53.065264" lon="-6.048081"></trkpt>
+      <trkpt lat="53.064484" lon="-6.047921"></trkpt>
+      <trkpt lat="53.064484" lon="-6.047921"></trkpt>
+      <trkpt lat="53.064351" lon="-6.047593"></trkpt>
+      <trkpt lat="53.064207" lon="-6.046928"></trkpt>
+      <trkpt lat="53.064031" lon="-6.045528"></trkpt>
+      <trkpt lat="53.063850" lon="-6.044287"></trkpt>
+      <trkpt lat="53.063680" lon="-6.043232"></trkpt>
+      <trkpt lat="53.063573" lon="-6.042853"></trkpt>
+  </trkseg></trk></gpx>

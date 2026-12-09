@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>connection to Seefin Loop</name><desc>OSM relation 9447437; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>connection to Seefin Loop</name><type>hiking</type><trkseg>
+      <trkpt lat="51.606134" lon="-9.678091"></trkpt>
+      <trkpt lat="51.606787" lon="-9.677585"></trkpt>
+      <trkpt lat="51.607192" lon="-9.677303"></trkpt>
+      <trkpt lat="51.607716" lon="-9.677023"></trkpt>
+      <trkpt lat="51.608093" lon="-9.676731"></trkpt>
+      <trkpt lat="51.608595" lon="-9.676442"></trkpt>
+      <trkpt lat="51.608914" lon="-9.676115"></trkpt>
+      <trkpt lat="51.609210" lon="-9.675756"></trkpt>
+      <trkpt lat="51.609498" lon="-9.675385"></trkpt>
+      <trkpt lat="51.609681" lon="-9.675382"></trkpt>
+      <trkpt lat="51.609873" lon="-9.675009"></trkpt>
+      <trkpt lat="51.610136" lon="-9.674764"></trkpt>
+      <trkpt lat="51.610403" lon="-9.674801"></trkpt>
+  </trkseg></trk></gpx>

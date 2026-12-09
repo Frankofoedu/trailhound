@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Net Walk &amp;amp; Shore Loney</name><desc>OSM relation 15479169; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Net Walk &amp;amp; Shore Loney</name><type>foot</type><trkseg>
+      <trkpt lat="54.404242" lon="-5.646781"></trkpt>
+      <trkpt lat="54.404350" lon="-5.646497"></trkpt>
+      <trkpt lat="54.405188" lon="-5.644771"></trkpt>
+      <trkpt lat="54.405680" lon="-5.643763"></trkpt>
+      <trkpt lat="54.405680" lon="-5.643763"></trkpt>
+      <trkpt lat="54.406078" lon="-5.642926"></trkpt>
+      <trkpt lat="54.406140" lon="-5.642817"></trkpt>
+      <trkpt lat="54.406221" lon="-5.642640"></trkpt>
+      <trkpt lat="54.406320" lon="-5.642397"></trkpt>
+      <trkpt lat="54.406320" lon="-5.642397"></trkpt>
+      <trkpt lat="54.406242" lon="-5.642393"></trkpt>
+      <trkpt lat="54.406063" lon="-5.642315"></trkpt>
+      <trkpt lat="54.405823" lon="-5.642232"></trkpt>
+      <trkpt lat="54.405695" lon="-5.642162"></trkpt>
+      <trkpt lat="54.405521" lon="-5.642039"></trkpt>
+      <trkpt lat="54.405081" lon="-5.641758"></trkpt>
+      <trkpt lat="54.404781" lon="-5.641585"></trkpt>
+      <trkpt lat="54.404534" lon="-5.641476"></trkpt>
+      <trkpt lat="54.404302" lon="-5.641323"></trkpt>
+      <trkpt lat="54.403846" lon="-5.640938"></trkpt>
+      <trkpt lat="54.403690" lon="-5.640796"></trkpt>
+      <trkpt lat="54.403556" lon="-5.640737"></trkpt>
+      <trkpt lat="54.403354" lon="-5.640748"></trkpt>
+      <trkpt lat="54.403176" lon="-5.640776"></trkpt>
+      <trkpt lat="54.402978" lon="-5.640826"></trkpt>
+      <trkpt lat="54.402759" lon="-5.640837"></trkpt>
+      <trkpt lat="54.402265" lon="-5.640902"></trkpt>
+      <trkpt lat="54.402150" lon="-5.640924"></trkpt>
+  </trkseg></trk></gpx>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>connection Peakeen Loop to Seefin Loop</name><desc>OSM relation 10119156; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>connection Peakeen Loop to Seefin Loop</name><type>hiking</type><trkseg>
+      <trkpt lat="51.598608" lon="-9.696740"></trkpt>
+      <trkpt lat="51.598679" lon="-9.696398"></trkpt>
+      <trkpt lat="51.598608" lon="-9.696740"></trkpt>
+      <trkpt lat="51.598438" lon="-9.697306"></trkpt>
+      <trkpt lat="51.598404" lon="-9.697847"></trkpt>
+      <trkpt lat="51.597884" lon="-9.699676"></trkpt>
+      <trkpt lat="51.597747" lon="-9.701574"></trkpt>
+      <trkpt lat="51.597645" lon="-9.702186"></trkpt>
+      <trkpt lat="51.597552" lon="-9.702588"></trkpt>
+      <trkpt lat="51.597493" lon="-9.703070"></trkpt>
+      <trkpt lat="51.597529" lon="-9.703646"></trkpt>
+      <trkpt lat="51.597347" lon="-9.704331"></trkpt>
+      <trkpt lat="51.596989" lon="-9.705673"></trkpt>
+      <trkpt lat="51.596706" lon="-9.706568"></trkpt>
+      <trkpt lat="51.596334" lon="-9.707636"></trkpt>
+      <trkpt lat="51.595516" lon="-9.709572"></trkpt>
+      <trkpt lat="51.595324" lon="-9.710642"></trkpt>
+      <trkpt lat="51.595257" lon="-9.710782"></trkpt>
+      <trkpt lat="51.595137" lon="-9.711191"></trkpt>
+  </trkseg></trk></gpx>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Mount Hillary - Knightfield Loop</name><desc>OSM relation 14765490; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Mount Hillary - Knightfield Loop</name><type>hiking</type><trkseg>
+      <trkpt lat="52.123406" lon="-8.843333"></trkpt>
+      <trkpt lat="52.121397" lon="-8.843459"></trkpt>
+      <trkpt lat="52.121397" lon="-8.843459"></trkpt>
+      <trkpt lat="52.120740" lon="-8.845271"></trkpt>
+      <trkpt lat="52.120235" lon="-8.848421"></trkpt>
+      <trkpt lat="52.119905" lon="-8.850177"></trkpt>
+      <trkpt lat="52.119212" lon="-8.853170"></trkpt>
+      <trkpt lat="52.118769" lon="-8.854948"></trkpt>
+      <trkpt lat="52.118247" lon="-8.856959"></trkpt>
+      <trkpt lat="52.118018" lon="-8.859056"></trkpt>
+      <trkpt lat="52.117925" lon="-8.859794"></trkpt>
+      <trkpt lat="52.117925" lon="-8.859794"></trkpt>
+      <trkpt lat="52.116272" lon="-8.859032"></trkpt>
+      <trkpt lat="52.116272" lon="-8.859032"></trkpt>
+      <trkpt lat="52.116675" lon="-8.854139"></trkpt>
+      <trkpt lat="52.117431" lon="-8.850019"></trkpt>
+      <trkpt lat="52.118350" lon="-8.845074"></trkpt>
+      <trkpt lat="52.118350" lon="-8.845074"></trkpt>
+      <trkpt lat="52.119491" lon="-8.845178"></trkpt>
+      <trkpt lat="52.119663" lon="-8.845013"></trkpt>
+      <trkpt lat="52.121053" lon="-8.843512"></trkpt>
+      <trkpt lat="52.121397" lon="-8.843459"></trkpt>
+      <trkpt lat="52.121397" lon="-8.843459"></trkpt>
+      <trkpt lat="52.123406" lon="-8.843333"></trkpt>
+  </trkseg></trk></gpx>

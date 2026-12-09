@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Nature Walk</name><desc>OSM relation 6152369; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Nature Walk</name><type>hiking</type><trkseg>
+      <trkpt lat="52.659452" lon="-7.541960"></trkpt>
+      <trkpt lat="52.659618" lon="-7.541467"></trkpt>
+      <trkpt lat="52.659901" lon="-7.541086"></trkpt>
+      <trkpt lat="52.660197" lon="-7.540732"></trkpt>
+      <trkpt lat="52.660324" lon="-7.540362"></trkpt>
+      <trkpt lat="52.660444" lon="-7.540152"></trkpt>
+      <trkpt lat="52.660600" lon="-7.540104"></trkpt>
+      <trkpt lat="52.660861" lon="-7.540110"></trkpt>
+      <trkpt lat="52.661127" lon="-7.539793"></trkpt>
+      <trkpt lat="52.661131" lon="-7.539444"></trkpt>
+      <trkpt lat="52.661258" lon="-7.539176"></trkpt>
+      <trkpt lat="52.661245" lon="-7.538758"></trkpt>
+      <trkpt lat="52.661625" lon="-7.537964"></trkpt>
+      <trkpt lat="52.662748" lon="-7.536435"></trkpt>
+      <trkpt lat="52.663358" lon="-7.535242"></trkpt>
+      <trkpt lat="52.663365" lon="-7.535011"></trkpt>
+      <trkpt lat="52.663641" lon="-7.534775"></trkpt>
+      <trkpt lat="52.663755" lon="-7.534598"></trkpt>
+      <trkpt lat="52.663755" lon="-7.534346"></trkpt>
+      <trkpt lat="52.663693" lon="-7.534110"></trkpt>
+      <trkpt lat="52.663550" lon="-7.533766"></trkpt>
+      <trkpt lat="52.659603" lon="-7.539109"></trkpt>
+      <trkpt lat="52.659216" lon="-7.540105"></trkpt>
+      <trkpt lat="52.659028" lon="-7.540832"></trkpt>
+      <trkpt lat="52.659039" lon="-7.541092"></trkpt>
+      <trkpt lat="52.659122" lon="-7.541338"></trkpt>
+      <trkpt lat="52.659452" lon="-7.541960"></trkpt>
+      <trkpt lat="52.659603" lon="-7.539109"></trkpt>
+      <trkpt lat="52.659750" lon="-7.538927"></trkpt>
+      <trkpt lat="52.660522" lon="-7.537873"></trkpt>
+      <trkpt lat="52.661934" lon="-7.535571"></trkpt>
+      <trkpt lat="52.663145" lon="-7.533935"></trkpt>
+      <trkpt lat="52.663550" lon="-7.533766"></trkpt>
+  </trkseg></trk></gpx>

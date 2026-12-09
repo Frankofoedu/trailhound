@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Spinc and Glenealo Valley</name><desc>OSM relation 4677071; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk>
+    <name>Spinc and Glenealo Valley</name>
+    <type>hiking</type>
+    <trkseg>
+      <trkpt lat="53.006402" lon="-6.346673"></trkpt>
+      <trkpt lat="53.006479" lon="-6.346598"></trkpt>
+      <trkpt lat="53.006693" lon="-6.346513"></trkpt>
+      <trkpt lat="53.006839" lon="-6.346505"></trkpt>
+      <trkpt lat="53.006922" lon="-6.346516"></trkpt>
+      <trkpt lat="53.007041" lon="-6.346555"></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

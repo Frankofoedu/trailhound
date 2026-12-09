@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Glen Loanan</name><desc>OSM relation 16031642; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Glen Loanan</name><type>foot</type><trkseg>
+      <trkpt lat="54.079671" lon="-5.953305"></trkpt>
+      <trkpt lat="54.079383" lon="-5.952898"></trkpt>
+      <trkpt lat="54.079286" lon="-5.952766"></trkpt>
+      <trkpt lat="54.079222" lon="-5.952690"></trkpt>
+      <trkpt lat="54.079139" lon="-5.952554"></trkpt>
+      <trkpt lat="54.079088" lon="-5.952447"></trkpt>
+      <trkpt lat="54.078997" lon="-5.952366"></trkpt>
+      <trkpt lat="54.078896" lon="-5.952346"></trkpt>
+      <trkpt lat="54.078696" lon="-5.952313"></trkpt>
+      <trkpt lat="54.078590" lon="-5.952241"></trkpt>
+      <trkpt lat="54.078495" lon="-5.952098"></trkpt>
+      <trkpt lat="54.078459" lon="-5.952071"></trkpt>
+      <trkpt lat="54.078290" lon="-5.951975"></trkpt>
+      <trkpt lat="54.078105" lon="-5.951719"></trkpt>
+      <trkpt lat="54.079671" lon="-5.953305"></trkpt>
+      <trkpt lat="54.079721" lon="-5.953351"></trkpt>
+      <trkpt lat="54.079735" lon="-5.953366"></trkpt>
+      <trkpt lat="54.079771" lon="-5.953406"></trkpt>
+      <trkpt lat="54.079819" lon="-5.953459"></trkpt>
+      <trkpt lat="54.079915" lon="-5.953593"></trkpt>
+  </trkseg></trk></gpx>

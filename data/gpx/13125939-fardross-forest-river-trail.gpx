@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Fardross Forest River Trail</name><desc>OSM relation 13125939; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Fardross Forest River Trail</name><type>foot</type><trkseg>
+      <trkpt lat="54.385199" lon="-7.199607"></trkpt>
+      <trkpt lat="54.385206" lon="-7.199541"></trkpt>
+      <trkpt lat="54.385106" lon="-7.199069"></trkpt>
+      <trkpt lat="54.385144" lon="-7.198189"></trkpt>
+      <trkpt lat="54.385169" lon="-7.197588"></trkpt>
+      <trkpt lat="54.385294" lon="-7.197030"></trkpt>
+      <trkpt lat="54.385435" lon="-7.196724"></trkpt>
+      <trkpt lat="54.385435" lon="-7.195995"></trkpt>
+      <trkpt lat="54.385303" lon="-7.195431"></trkpt>
+      <trkpt lat="54.384985" lon="-7.195335"></trkpt>
+      <trkpt lat="54.384144" lon="-7.196279"></trkpt>
+      <trkpt lat="54.383982" lon="-7.196419"></trkpt>
+      <trkpt lat="54.383832" lon="-7.196134"></trkpt>
+      <trkpt lat="54.383607" lon="-7.196032"></trkpt>
+      <trkpt lat="54.383142" lon="-7.195829"></trkpt>
+      <trkpt lat="54.383013" lon="-7.195780"></trkpt>
+      <trkpt lat="54.383079" lon="-7.195533"></trkpt>
+      <trkpt lat="54.382963" lon="-7.195249"></trkpt>
+      <trkpt lat="54.382876" lon="-7.194992"></trkpt>
+      <trkpt lat="54.382832" lon="-7.194761"></trkpt>
+      <trkpt lat="54.382901" lon="-7.194691"></trkpt>
+      <trkpt lat="54.383204" lon="-7.194782"></trkpt>
+      <trkpt lat="54.383485" lon="-7.194852"></trkpt>
+      <trkpt lat="54.383791" lon="-7.195126"></trkpt>
+      <trkpt lat="54.384016" lon="-7.195394"></trkpt>
+      <trkpt lat="54.384097" lon="-7.195866"></trkpt>
+      <trkpt lat="54.384144" lon="-7.196279"></trkpt>
+  </trkseg></trk></gpx>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Erritt Lodge Loop Walk</name><desc>OSM relation 15585698; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Erritt Lodge Loop Walk</name><type>walking</type><trkseg>
+      <trkpt lat="53.807557" lon="-8.691607"></trkpt>
+      <trkpt lat="53.807730" lon="-8.691501"></trkpt>
+      <trkpt lat="53.807783" lon="-8.691438"></trkpt>
+      <trkpt lat="53.807791" lon="-8.691960"></trkpt>
+      <trkpt lat="53.807824" lon="-8.692059"></trkpt>
+      <trkpt lat="53.807879" lon="-8.692175"></trkpt>
+      <trkpt lat="53.807934" lon="-8.692385"></trkpt>
+      <trkpt lat="53.807979" lon="-8.692581"></trkpt>
+      <trkpt lat="53.808047" lon="-8.692860"></trkpt>
+      <trkpt lat="53.808077" lon="-8.692961"></trkpt>
+      <trkpt lat="53.808120" lon="-8.693096"></trkpt>
+      <trkpt lat="53.808231" lon="-8.693259"></trkpt>
+      <trkpt lat="53.808326" lon="-8.693380"></trkpt>
+      <trkpt lat="53.808428" lon="-8.693524"></trkpt>
+      <trkpt lat="53.808536" lon="-8.693603"></trkpt>
+      <trkpt lat="53.808625" lon="-8.693675"></trkpt>
+      <trkpt lat="53.808681" lon="-8.693743"></trkpt>
+      <trkpt lat="53.808725" lon="-8.693870"></trkpt>
+      <trkpt lat="53.808916" lon="-8.694501"></trkpt>
+      <trkpt lat="53.808971" lon="-8.694688"></trkpt>
+      <trkpt lat="53.809013" lon="-8.694884"></trkpt>
+      <trkpt lat="53.809062" lon="-8.695119"></trkpt>
+      <trkpt lat="53.809134" lon="-8.695250"></trkpt>
+      <trkpt lat="53.809205" lon="-8.695351"></trkpt>
+      <trkpt lat="53.809285" lon="-8.695447"></trkpt>
+      <trkpt lat="53.809337" lon="-8.695518"></trkpt>
+      <trkpt lat="53.807791" lon="-8.691960"></trkpt>
+      <trkpt lat="53.807685" lon="-8.691736"></trkpt>
+      <trkpt lat="53.807649" lon="-8.691685"></trkpt>
+  </trkseg></trk></gpx>

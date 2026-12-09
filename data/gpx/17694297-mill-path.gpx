@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Mill Path</name><desc>OSM relation 17694297; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Mill Path</name><type>foot</type><trkseg>
+      <trkpt lat="55.022178" lon="-7.180521"></trkpt>
+      <trkpt lat="55.022178" lon="-7.180498"></trkpt>
+      <trkpt lat="55.022289" lon="-7.175284"></trkpt>
+      <trkpt lat="55.022303" lon="-7.175107"></trkpt>
+      <trkpt lat="55.022326" lon="-7.174869"></trkpt>
+      <trkpt lat="55.022326" lon="-7.174869"></trkpt>
+      <trkpt lat="55.022342" lon="-7.174867"></trkpt>
+      <trkpt lat="55.022349" lon="-7.174669"></trkpt>
+      <trkpt lat="55.022358" lon="-7.174425"></trkpt>
+      <trkpt lat="55.022359" lon="-7.174406"></trkpt>
+      <trkpt lat="55.022372" lon="-7.174075"></trkpt>
+      <trkpt lat="55.022385" lon="-7.173757"></trkpt>
+      <trkpt lat="55.022389" lon="-7.173668"></trkpt>
+      <trkpt lat="55.022392" lon="-7.173559"></trkpt>
+      <trkpt lat="55.022392" lon="-7.173559"></trkpt>
+      <trkpt lat="55.022385" lon="-7.173548"></trkpt>
+      <trkpt lat="55.022334" lon="-7.173467"></trkpt>
+      <trkpt lat="55.022290" lon="-7.173381"></trkpt>
+      <trkpt lat="55.022286" lon="-7.173373"></trkpt>
+      <trkpt lat="55.022286" lon="-7.173373"></trkpt>
+      <trkpt lat="55.022304" lon="-7.173339"></trkpt>
+      <trkpt lat="55.022308" lon="-7.173258"></trkpt>
+      <trkpt lat="55.022317" lon="-7.173088"></trkpt>
+      <trkpt lat="55.022330" lon="-7.172773"></trkpt>
+      <trkpt lat="55.022358" lon="-7.172751"></trkpt>
+      <trkpt lat="55.022358" lon="-7.172751"></trkpt>
+      <trkpt lat="55.022358" lon="-7.172727"></trkpt>
+      <trkpt lat="55.022364" lon="-7.172393"></trkpt>
+      <trkpt lat="55.022364" lon="-7.172393"></trkpt>
+      <trkpt lat="55.022424" lon="-7.169653"></trkpt>
+      <trkpt lat="55.022424" lon="-7.169653"></trkpt>
+      <trkpt lat="55.022448" lon="-7.168773"></trkpt>
+  </trkseg></trk></gpx>

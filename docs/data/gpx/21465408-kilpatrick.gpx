@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Kilpatrick</name><desc>OSM relation 21465408; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Kilpatrick</name><type>walking</type><trkseg>
+      <trkpt lat="53.600867" lon="-7.409450"></trkpt>
+      <trkpt lat="53.600851" lon="-7.409166"></trkpt>
+      <trkpt lat="53.600840" lon="-7.408968"></trkpt>
+      <trkpt lat="53.600810" lon="-7.408629"></trkpt>
+      <trkpt lat="53.600792" lon="-7.408424"></trkpt>
+      <trkpt lat="53.600687" lon="-7.407505"></trkpt>
+      <trkpt lat="53.600576" lon="-7.406881"></trkpt>
+      <trkpt lat="53.600392" lon="-7.406104"></trkpt>
+      <trkpt lat="53.600370" lon="-7.405955"></trkpt>
+      <trkpt lat="53.598856" lon="-7.406663"></trkpt>
+      <trkpt lat="53.598497" lon="-7.407108"></trkpt>
+      <trkpt lat="53.598087" lon="-7.407350"></trkpt>
+      <trkpt lat="53.597837" lon="-7.407350"></trkpt>
+      <trkpt lat="53.597649" lon="-7.407481"></trkpt>
+      <trkpt lat="53.597327" lon="-7.407752"></trkpt>
+      <trkpt lat="53.596862" lon="-7.408060"></trkpt>
+      <trkpt lat="53.596335" lon="-7.408453"></trkpt>
+      <trkpt lat="53.596058" lon="-7.408714"></trkpt>
+      <trkpt lat="53.595393" lon="-7.409041"></trkpt>
+      <trkpt lat="53.595481" lon="-7.409648"></trkpt>
+      <trkpt lat="53.595459" lon="-7.410321"></trkpt>
+      <trkpt lat="53.595332" lon="-7.411012"></trkpt>
+      <trkpt lat="53.595227" lon="-7.411581"></trkpt>
+      <trkpt lat="53.595770" lon="-7.411619"></trkpt>
+      <trkpt lat="53.596125" lon="-7.411423"></trkpt>
+      <trkpt lat="53.597250" lon="-7.410806"></trkpt>
+      <trkpt lat="53.598137" lon="-7.410386"></trkpt>
+      <trkpt lat="53.598619" lon="-7.410171"></trkpt>
+      <trkpt lat="53.599051" lon="-7.410134"></trkpt>
+      <trkpt lat="53.600431" lon="-7.409741"></trkpt>
+      <trkpt lat="53.600415" lon="-7.409620"></trkpt>
+      <trkpt lat="53.600387" lon="-7.409237"></trkpt>
+      <trkpt lat="53.600415" lon="-7.408854"></trkpt>
+      <trkpt lat="53.600570" lon="-7.408695"></trkpt>
+      <trkpt lat="53.600810" lon="-7.408629"></trkpt>
+      <trkpt lat="53.600370" lon="-7.405955"></trkpt>
+      <trkpt lat="53.600302" lon="-7.405929"></trkpt>
+      <trkpt lat="53.600152" lon="-7.405746"></trkpt>
+      <trkpt lat="53.600012" lon="-7.405833"></trkpt>
+      <trkpt lat="53.599745" lon="-7.405988"></trkpt>
+      <trkpt lat="53.599496" lon="-7.406170"></trkpt>
+      <trkpt lat="53.598856" lon="-7.406663"></trkpt>
+  </trkseg></trk></gpx>

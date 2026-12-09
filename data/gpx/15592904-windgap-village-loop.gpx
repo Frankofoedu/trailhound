@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Windgap Village Loop</name><desc>OSM relation 15592904; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Windgap Village Loop</name><type>foot</type><trkseg>
+      <trkpt lat="52.462475" lon="-7.394565"></trkpt>
+      <trkpt lat="52.462505" lon="-7.394593"></trkpt>
+      <trkpt lat="52.462505" lon="-7.394593"></trkpt>
+      <trkpt lat="52.462516" lon="-7.394603"></trkpt>
+      <trkpt lat="52.462516" lon="-7.394603"></trkpt>
+      <trkpt lat="52.462558" lon="-7.394649"></trkpt>
+      <trkpt lat="52.462601" lon="-7.394674"></trkpt>
+      <trkpt lat="52.462637" lon="-7.394705"></trkpt>
+      <trkpt lat="52.462665" lon="-7.394779"></trkpt>
+      <trkpt lat="52.462693" lon="-7.394826"></trkpt>
+      <trkpt lat="52.462693" lon="-7.394826"></trkpt>
+      <trkpt lat="52.462713" lon="-7.394842"></trkpt>
+      <trkpt lat="52.462713" lon="-7.394842"></trkpt>
+      <trkpt lat="52.462732" lon="-7.394875"></trkpt>
+      <trkpt lat="52.462754" lon="-7.394906"></trkpt>
+      <trkpt lat="52.462826" lon="-7.394929"></trkpt>
+      <trkpt lat="52.462784" lon="-7.398425"></trkpt>
+      <trkpt lat="52.462764" lon="-7.398587"></trkpt>
+      <trkpt lat="52.462736" lon="-7.398961"></trkpt>
+      <trkpt lat="52.462754" lon="-7.399121"></trkpt>
+      <trkpt lat="52.462748" lon="-7.399282"></trkpt>
+  </trkseg></trk></gpx>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Chapel Farm Stream Path</name><desc>OSM relation 15341296; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Chapel Farm Stream Path</name><type>walking</type><trkseg>
+      <trkpt lat="53.525484" lon="-6.170943"></trkpt>
+      <trkpt lat="53.525477" lon="-6.170806"></trkpt>
+      <trkpt lat="53.525459" lon="-6.170433"></trkpt>
+      <trkpt lat="53.525380" lon="-6.169685"></trkpt>
+      <trkpt lat="53.525347" lon="-6.169497"></trkpt>
+      <trkpt lat="53.525281" lon="-6.169319"></trkpt>
+      <trkpt lat="53.525237" lon="-6.169189"></trkpt>
+      <trkpt lat="53.525192" lon="-6.168985"></trkpt>
+      <trkpt lat="53.525142" lon="-6.168851"></trkpt>
+      <trkpt lat="53.524954" lon="-6.168607"></trkpt>
+      <trkpt lat="53.524892" lon="-6.168575"></trkpt>
+      <trkpt lat="53.524833" lon="-6.168610"></trkpt>
+      <trkpt lat="53.524720" lon="-6.168689"></trkpt>
+      <trkpt lat="53.524605" lon="-6.168683"></trkpt>
+      <trkpt lat="53.524499" lon="-6.168656"></trkpt>
+      <trkpt lat="53.524402" lon="-6.168588"></trkpt>
+      <trkpt lat="53.524250" lon="-6.168504"></trkpt>
+      <trkpt lat="53.523934" lon="-6.168567"></trkpt>
+      <trkpt lat="53.523867" lon="-6.168602"></trkpt>
+      <trkpt lat="53.523816" lon="-6.168675"></trkpt>
+      <trkpt lat="53.523653" lon="-6.169138"></trkpt>
+      <trkpt lat="53.523609" lon="-6.169262"></trkpt>
+      <trkpt lat="53.523440" lon="-6.169866"></trkpt>
+      <trkpt lat="53.523418" lon="-6.169956"></trkpt>
+  </trkseg></trk></gpx>

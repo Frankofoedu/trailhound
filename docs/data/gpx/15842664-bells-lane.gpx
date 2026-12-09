@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Bells Lane</name><desc>OSM relation 15842664; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Bells Lane</name><type>foot</type><trkseg>
+      <trkpt lat="54.183115" lon="-6.312644"></trkpt>
+      <trkpt lat="54.183130" lon="-6.312650"></trkpt>
+      <trkpt lat="54.183144" lon="-6.312656"></trkpt>
+      <trkpt lat="54.183595" lon="-6.312863"></trkpt>
+      <trkpt lat="54.183609" lon="-6.312873"></trkpt>
+      <trkpt lat="54.183838" lon="-6.313043"></trkpt>
+      <trkpt lat="54.184147" lon="-6.313353"></trkpt>
+      <trkpt lat="54.184264" lon="-6.313470"></trkpt>
+      <trkpt lat="54.184601" lon="-6.313781"></trkpt>
+      <trkpt lat="54.184623" lon="-6.313793"></trkpt>
+      <trkpt lat="54.184793" lon="-6.313892"></trkpt>
+      <trkpt lat="54.184968" lon="-6.313991"></trkpt>
+      <trkpt lat="54.185219" lon="-6.314108"></trkpt>
+      <trkpt lat="54.185469" lon="-6.314234"></trkpt>
+      <trkpt lat="54.185711" lon="-6.314350"></trkpt>
+      <trkpt lat="54.185872" lon="-6.314445"></trkpt>
+      <trkpt lat="54.186030" lon="-6.314553"></trkpt>
+      <trkpt lat="54.186438" lon="-6.314947"></trkpt>
+      <trkpt lat="54.186570" lon="-6.315007"></trkpt>
+      <trkpt lat="54.186816" lon="-6.315091"></trkpt>
+      <trkpt lat="54.187078" lon="-6.315178"></trkpt>
+      <trkpt lat="54.187447" lon="-6.315313"></trkpt>
+      <trkpt lat="54.187586" lon="-6.315395"></trkpt>
+      <trkpt lat="54.187704" lon="-6.315456"></trkpt>
+      <trkpt lat="54.187767" lon="-6.315488"></trkpt>
+  </trkseg></trk></gpx>

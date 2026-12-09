@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Bluebell Walk</name><desc>OSM relation 15317878; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Bluebell Walk</name><type>hiking</type><trkseg>
+      <trkpt lat="53.601005" lon="-8.138566"></trkpt>
+      <trkpt lat="53.600948" lon="-8.138563"></trkpt>
+      <trkpt lat="53.598749" lon="-8.138394"></trkpt>
+      <trkpt lat="53.598100" lon="-8.138179"></trkpt>
+      <trkpt lat="53.596782" lon="-8.138126"></trkpt>
+      <trkpt lat="53.597750" lon="-8.141744"></trkpt>
+  </trkseg></trk></gpx>

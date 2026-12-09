@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Fitwalk Circuit</name><desc>OSM relation 7134260; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Fitwalk Circuit</name><type>foot</type><trkseg>
+      <trkpt lat="53.294287" lon="-6.331751"></trkpt>
+      <trkpt lat="53.294492" lon="-6.331011"></trkpt>
+      <trkpt lat="53.294832" lon="-6.329830"></trkpt>
+      <trkpt lat="53.294287" lon="-6.331751"></trkpt>
+      <trkpt lat="53.294061" lon="-6.331996"></trkpt>
+      <trkpt lat="53.294061" lon="-6.331996"></trkpt>
+      <trkpt lat="53.294043" lon="-6.331735"></trkpt>
+      <trkpt lat="53.294077" lon="-6.331571"></trkpt>
+      <trkpt lat="53.294077" lon="-6.331571"></trkpt>
+      <trkpt lat="53.293856" lon="-6.331423"></trkpt>
+      <trkpt lat="53.293575" lon="-6.331273"></trkpt>
+      <trkpt lat="53.293127" lon="-6.331059"></trkpt>
+      <trkpt lat="53.292988" lon="-6.330716"></trkpt>
+      <trkpt lat="53.292927" lon="-6.330526"></trkpt>
+      <trkpt lat="53.292932" lon="-6.330328"></trkpt>
+      <trkpt lat="53.292959" lon="-6.330148"></trkpt>
+      <trkpt lat="53.292971" lon="-6.330116"></trkpt>
+      <trkpt lat="53.292971" lon="-6.330116"></trkpt>
+      <trkpt lat="53.293090" lon="-6.330232"></trkpt>
+      <trkpt lat="53.293299" lon="-6.330468"></trkpt>
+      <trkpt lat="53.293469" lon="-6.330519"></trkpt>
+      <trkpt lat="53.293710" lon="-6.330459"></trkpt>
+      <trkpt lat="53.293889" lon="-6.330284"></trkpt>
+      <trkpt lat="53.293992" lon="-6.330141"></trkpt>
+      <trkpt lat="53.294171" lon="-6.330013"></trkpt>
+      <trkpt lat="53.294306" lon="-6.329964"></trkpt>
+      <trkpt lat="53.294568" lon="-6.329897"></trkpt>
+      <trkpt lat="53.294832" lon="-6.329830"></trkpt>
+  </trkseg></trk></gpx>

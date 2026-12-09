@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>John Murray Way</name><desc>OSM relation 14361942; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>John Murray Way</name><type>hiking</type><trkseg>
+      <trkpt lat="52.816917" lon="-7.473010"></trkpt>
+      <trkpt lat="52.816802" lon="-7.472905"></trkpt>
+      <trkpt lat="52.816739" lon="-7.472878"></trkpt>
+      <trkpt lat="52.816622" lon="-7.472862"></trkpt>
+      <trkpt lat="52.816541" lon="-7.472924"></trkpt>
+      <trkpt lat="52.816316" lon="-7.473050"></trkpt>
+      <trkpt lat="52.816187" lon="-7.473098"></trkpt>
+      <trkpt lat="52.816093" lon="-7.473096"></trkpt>
+      <trkpt lat="52.815998" lon="-7.473066"></trkpt>
+      <trkpt lat="52.815912" lon="-7.472986"></trkpt>
+      <trkpt lat="52.815866" lon="-7.472935"></trkpt>
+      <trkpt lat="52.815827" lon="-7.472880"></trkpt>
+      <trkpt lat="52.815816" lon="-7.472865"></trkpt>
+      <trkpt lat="52.815729" lon="-7.472715"></trkpt>
+      <trkpt lat="52.815558" lon="-7.472523"></trkpt>
+      <trkpt lat="52.816917" lon="-7.473010"></trkpt>
+      <trkpt lat="52.817122" lon="-7.473639"></trkpt>
+      <trkpt lat="52.817211" lon="-7.473956"></trkpt>
+      <trkpt lat="52.817252" lon="-7.474099"></trkpt>
+      <trkpt lat="52.817332" lon="-7.474377"></trkpt>
+  </trkseg></trk></gpx>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Cow Lane</name><desc>OSM relation 15967657; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Cow Lane</name><type>foot</type><trkseg>
+      <trkpt lat="54.250924" lon="-5.951051"></trkpt>
+      <trkpt lat="54.251160" lon="-5.950379"></trkpt>
+      <trkpt lat="54.251194" lon="-5.950284"></trkpt>
+      <trkpt lat="54.251452" lon="-5.949498"></trkpt>
+      <trkpt lat="54.251677" lon="-5.948812"></trkpt>
+      <trkpt lat="54.252058" lon="-5.947710"></trkpt>
+      <trkpt lat="54.252091" lon="-5.947629"></trkpt>
+      <trkpt lat="54.250924" lon="-5.951051"></trkpt>
+      <trkpt lat="54.250894" lon="-5.951026"></trkpt>
+      <trkpt lat="54.250875" lon="-5.951009"></trkpt>
+      <trkpt lat="54.250875" lon="-5.951009"></trkpt>
+      <trkpt lat="54.250666" lon="-5.951353"></trkpt>
+      <trkpt lat="54.250666" lon="-5.951353"></trkpt>
+      <trkpt lat="54.250628" lon="-5.951402"></trkpt>
+      <trkpt lat="54.250628" lon="-5.951402"></trkpt>
+      <trkpt lat="54.250553" lon="-5.951497"></trkpt>
+      <trkpt lat="54.250447" lon="-5.951716"></trkpt>
+      <trkpt lat="54.250348" lon="-5.951935"></trkpt>
+      <trkpt lat="54.250318" lon="-5.952059"></trkpt>
+      <trkpt lat="54.250241" lon="-5.952353"></trkpt>
+      <trkpt lat="54.250142" lon="-5.952710"></trkpt>
+      <trkpt lat="54.250083" lon="-5.952919"></trkpt>
+      <trkpt lat="54.250026" lon="-5.953048"></trkpt>
+      <trkpt lat="54.249978" lon="-5.953082"></trkpt>
+      <trkpt lat="54.249978" lon="-5.953082"></trkpt>
+      <trkpt lat="54.249945" lon="-5.953106"></trkpt>
+      <trkpt lat="54.249945" lon="-5.953106"></trkpt>
+      <trkpt lat="54.248273" lon="-5.954293"></trkpt>
+  </trkseg></trk></gpx>

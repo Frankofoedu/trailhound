@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Tullnashane River Trail</name><desc>OSM relation 13092079; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Tullnashane River Trail</name><type>foot</type><trkseg>
+      <trkpt lat="54.683109" lon="-7.860959"></trkpt>
+      <trkpt lat="54.682781" lon="-7.860494"></trkpt>
+      <trkpt lat="54.682472" lon="-7.860021"></trkpt>
+      <trkpt lat="54.682193" lon="-7.859392"></trkpt>
+      <trkpt lat="54.681970" lon="-7.858855"></trkpt>
+      <trkpt lat="54.681911" lon="-7.858713"></trkpt>
+      <trkpt lat="54.681889" lon="-7.858659"></trkpt>
+      <trkpt lat="54.681970" lon="-7.858855"></trkpt>
+      <trkpt lat="54.682073" lon="-7.859390"></trkpt>
+      <trkpt lat="54.682123" lon="-7.859820"></trkpt>
+      <trkpt lat="54.682309" lon="-7.860163"></trkpt>
+      <trkpt lat="54.682210" lon="-7.860699"></trkpt>
+      <trkpt lat="54.682296" lon="-7.861171"></trkpt>
+      <trkpt lat="54.682681" lon="-7.861085"></trkpt>
+      <trkpt lat="54.683109" lon="-7.860959"></trkpt>
+  </trkseg></trk></gpx>

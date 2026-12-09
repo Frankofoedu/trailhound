@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Manse Lane</name><desc>OSM relation 15907071; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Manse Lane</name><type>foot</type><trkseg>
+      <trkpt lat="54.259086" lon="-5.846121"></trkpt>
+      <trkpt lat="54.258887" lon="-5.846845"></trkpt>
+      <trkpt lat="54.258695" lon="-5.847337"></trkpt>
+      <trkpt lat="54.258658" lon="-5.847433"></trkpt>
+      <trkpt lat="54.259086" lon="-5.846121"></trkpt>
+      <trkpt lat="54.259165" lon="-5.845752"></trkpt>
+      <trkpt lat="54.259165" lon="-5.845752"></trkpt>
+      <trkpt lat="54.259172" lon="-5.845671"></trkpt>
+      <trkpt lat="54.259295" lon="-5.844839"></trkpt>
+      <trkpt lat="54.259326" lon="-5.844476"></trkpt>
+  </trkseg></trk></gpx>

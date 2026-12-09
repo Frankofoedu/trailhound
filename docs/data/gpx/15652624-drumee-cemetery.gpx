@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Drumee Cemetery</name><desc>OSM relation 15652624; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Drumee Cemetery</name><type>foot</type><trkseg>
+      <trkpt lat="54.248407" lon="-5.932468"></trkpt>
+      <trkpt lat="54.248604" lon="-5.932678"></trkpt>
+      <trkpt lat="54.248407" lon="-5.932468"></trkpt>
+      <trkpt lat="54.248168" lon="-5.932213"></trkpt>
+      <trkpt lat="54.248168" lon="-5.932213"></trkpt>
+      <trkpt lat="54.248103" lon="-5.932144"></trkpt>
+      <trkpt lat="54.247214" lon="-5.931283"></trkpt>
+      <trkpt lat="54.246963" lon="-5.931040"></trkpt>
+      <trkpt lat="54.246889" lon="-5.930961"></trkpt>
+      <trkpt lat="54.246577" lon="-5.930627"></trkpt>
+      <trkpt lat="54.246252" lon="-5.930281"></trkpt>
+      <trkpt lat="54.246161" lon="-5.930185"></trkpt>
+      <trkpt lat="54.246010" lon="-5.930024"></trkpt>
+      <trkpt lat="54.245932" lon="-5.929931"></trkpt>
+      <trkpt lat="54.245185" lon="-5.929041"></trkpt>
+      <trkpt lat="54.245041" lon="-5.928872"></trkpt>
+      <trkpt lat="54.244686" lon="-5.928454"></trkpt>
+      <trkpt lat="54.244615" lon="-5.928371"></trkpt>
+      <trkpt lat="54.244544" lon="-5.928271"></trkpt>
+      <trkpt lat="54.244544" lon="-5.928271"></trkpt>
+      <trkpt lat="54.244442" lon="-5.928149"></trkpt>
+      <trkpt lat="54.244421" lon="-5.928123"></trkpt>
+      <trkpt lat="54.244421" lon="-5.928123"></trkpt>
+      <trkpt lat="54.244101" lon="-5.927792"></trkpt>
+      <trkpt lat="54.243868" lon="-5.927499"></trkpt>
+      <trkpt lat="54.243376" lon="-5.926905"></trkpt>
+      <trkpt lat="54.242433" lon="-5.925771"></trkpt>
+      <trkpt lat="54.241082" lon="-5.924146"></trkpt>
+      <trkpt lat="54.240963" lon="-5.924006"></trkpt>
+      <trkpt lat="54.240598" lon="-5.923574"></trkpt>
+      <trkpt lat="54.240243" lon="-5.923251"></trkpt>
+      <trkpt lat="54.239878" lon="-5.922981"></trkpt>
+      <trkpt lat="54.239427" lon="-5.922726"></trkpt>
+      <trkpt lat="54.238964" lon="-5.922332"></trkpt>
+      <trkpt lat="54.238782" lon="-5.922130"></trkpt>
+      <trkpt lat="54.238509" lon="-5.921845"></trkpt>
+  </trkseg></trk></gpx>

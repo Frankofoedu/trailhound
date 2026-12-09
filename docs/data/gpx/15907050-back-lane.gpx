@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Back Lane</name><desc>OSM relation 15907050; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Back Lane</name><type>foot</type><trkseg>
+      <trkpt lat="54.258658" lon="-5.847433"></trkpt>
+      <trkpt lat="54.258637" lon="-5.847498"></trkpt>
+      <trkpt lat="54.258633" lon="-5.847510"></trkpt>
+      <trkpt lat="54.258627" lon="-5.847531"></trkpt>
+      <trkpt lat="54.258461" lon="-5.847938"></trkpt>
+      <trkpt lat="54.258313" lon="-5.848281"></trkpt>
+      <trkpt lat="54.257889" lon="-5.849093"></trkpt>
+      <trkpt lat="54.257591" lon="-5.849624"></trkpt>
+      <trkpt lat="54.257303" lon="-5.850016"></trkpt>
+      <trkpt lat="54.257065" lon="-5.850231"></trkpt>
+      <trkpt lat="54.256992" lon="-5.850288"></trkpt>
+      <trkpt lat="54.256661" lon="-5.850590"></trkpt>
+      <trkpt lat="54.256034" lon="-5.851287"></trkpt>
+      <trkpt lat="54.255980" lon="-5.851391"></trkpt>
+  </trkseg></trk></gpx>

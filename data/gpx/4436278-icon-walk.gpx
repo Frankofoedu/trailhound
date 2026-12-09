@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Icon Walk</name><desc>OSM relation 4436278; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Icon Walk</name><type>foot</type><trkseg>
+      <trkpt lat="53.346052" lon="-6.261839"></trkpt>
+      <trkpt lat="53.346106" lon="-6.261328"></trkpt>
+      <trkpt lat="53.346127" lon="-6.261160"></trkpt>
+      <trkpt lat="53.346180" lon="-6.260658"></trkpt>
+      <trkpt lat="53.346180" lon="-6.260658"></trkpt>
+      <trkpt lat="53.346260" lon="-6.260147"></trkpt>
+      <trkpt lat="53.346278" lon="-6.259987"></trkpt>
+      <trkpt lat="53.346557" lon="-6.260733"></trkpt>
+      <trkpt lat="53.346468" lon="-6.260688"></trkpt>
+      <trkpt lat="53.346180" lon="-6.260658"></trkpt>
+      <trkpt lat="53.345727" lon="-6.260599"></trkpt>
+      <trkpt lat="53.345769" lon="-6.259919"></trkpt>
+      <trkpt lat="53.345824" lon="-6.259925"></trkpt>
+      <trkpt lat="53.346085" lon="-6.259954"></trkpt>
+      <trkpt lat="53.346240" lon="-6.259982"></trkpt>
+      <trkpt lat="53.346278" lon="-6.259987"></trkpt>
+      <trkpt lat="53.346635" lon="-6.260035"></trkpt>
+      <trkpt lat="53.346711" lon="-6.260078"></trkpt>
+  </trkseg></trk></gpx>

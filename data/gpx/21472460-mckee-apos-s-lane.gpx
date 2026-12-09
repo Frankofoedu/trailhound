@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>McKee&amp;apos;s Lane</name><desc>OSM relation 21472460; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>McKee&amp;apos;s Lane</name><type>foot</type><trkseg>
+      <trkpt lat="54.650177" lon="-5.742237"></trkpt>
+      <trkpt lat="54.650220" lon="-5.742157"></trkpt>
+      <trkpt lat="54.650259" lon="-5.742076"></trkpt>
+      <trkpt lat="54.651861" lon="-5.740072"></trkpt>
+      <trkpt lat="54.654468" lon="-5.737061"></trkpt>
+      <trkpt lat="54.654685" lon="-5.736795"></trkpt>
+      <trkpt lat="54.655563" lon="-5.735825"></trkpt>
+  </trkseg></trk></gpx>

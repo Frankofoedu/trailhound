@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Ballyfoyle Mass Path</name><desc>OSM relation 15993113; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Ballyfoyle Mass Path</name><type>foot</type><trkseg>
+      <trkpt lat="52.719976" lon="-7.233356"></trkpt>
+      <trkpt lat="52.720045" lon="-7.233628"></trkpt>
+      <trkpt lat="52.720426" lon="-7.235177"></trkpt>
+      <trkpt lat="52.720466" lon="-7.235161"></trkpt>
+      <trkpt lat="52.720440" lon="-7.235260"></trkpt>
+      <trkpt lat="52.720780" lon="-7.236038"></trkpt>
+      <trkpt lat="52.720837" lon="-7.236188"></trkpt>
+      <trkpt lat="52.719976" lon="-7.233356"></trkpt>
+      <trkpt lat="52.719957" lon="-7.233289"></trkpt>
+  </trkseg></trk></gpx>

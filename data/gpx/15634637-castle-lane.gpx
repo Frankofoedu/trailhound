@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Castle Lane</name><desc>OSM relation 15634637; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Castle Lane</name><type>foot</type><trkseg>
+      <trkpt lat="54.260723" lon="-5.844783"></trkpt>
+      <trkpt lat="54.261054" lon="-5.844859"></trkpt>
+      <trkpt lat="54.261431" lon="-5.844935"></trkpt>
+      <trkpt lat="54.261463" lon="-5.844952"></trkpt>
+      <trkpt lat="54.261538" lon="-5.845028"></trkpt>
+      <trkpt lat="54.261592" lon="-5.845113"></trkpt>
+      <trkpt lat="54.261769" lon="-5.845378"></trkpt>
+      <trkpt lat="54.261769" lon="-5.845378"></trkpt>
+      <trkpt lat="54.262125" lon="-5.845993"></trkpt>
+      <trkpt lat="54.262182" lon="-5.846090"></trkpt>
+      <trkpt lat="54.262223" lon="-5.846148"></trkpt>
+      <trkpt lat="54.262445" lon="-5.846347"></trkpt>
+      <trkpt lat="54.262683" lon="-5.846577"></trkpt>
+      <trkpt lat="54.262795" lon="-5.846785"></trkpt>
+      <trkpt lat="54.262827" lon="-5.846846"></trkpt>
+      <trkpt lat="54.263165" lon="-5.847569"></trkpt>
+      <trkpt lat="54.263363" lon="-5.848090"></trkpt>
+      <trkpt lat="54.263556" lon="-5.848771"></trkpt>
+      <trkpt lat="54.263686" lon="-5.849238"></trkpt>
+      <trkpt lat="54.263799" lon="-5.849640"></trkpt>
+      <trkpt lat="54.263877" lon="-5.849876"></trkpt>
+      <trkpt lat="54.263996" lon="-5.850086"></trkpt>
+      <trkpt lat="54.264156" lon="-5.850311"></trkpt>
+      <trkpt lat="54.264309" lon="-5.850563"></trkpt>
+      <trkpt lat="54.264386" lon="-5.850804"></trkpt>
+      <trkpt lat="54.264401" lon="-5.850927"></trkpt>
+      <trkpt lat="54.264401" lon="-5.850927"></trkpt>
+      <trkpt lat="54.264393" lon="-5.850959"></trkpt>
+      <trkpt lat="54.264362" lon="-5.851122"></trkpt>
+      <trkpt lat="54.264301" lon="-5.851443"></trkpt>
+      <trkpt lat="54.264282" lon="-5.851546"></trkpt>
+  </trkseg></trk></gpx>

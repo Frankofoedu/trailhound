@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Chapel Pad</name><desc>OSM relation 15906746; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Chapel Pad</name><type>foot</type><trkseg>
+      <trkpt lat="54.367089" lon="-5.850661"></trkpt>
+      <trkpt lat="54.367168" lon="-5.850499"></trkpt>
+      <trkpt lat="54.367290" lon="-5.850275"></trkpt>
+      <trkpt lat="54.367420" lon="-5.850048"></trkpt>
+      <trkpt lat="54.367530" lon="-5.849894"></trkpt>
+      <trkpt lat="54.367599" lon="-5.849790"></trkpt>
+      <trkpt lat="54.367587" lon="-5.849747"></trkpt>
+      <trkpt lat="54.367574" lon="-5.849705"></trkpt>
+      <trkpt lat="54.367664" lon="-5.849566"></trkpt>
+      <trkpt lat="54.367680" lon="-5.849545"></trkpt>
+      <trkpt lat="54.367778" lon="-5.849285"></trkpt>
+      <trkpt lat="54.367846" lon="-5.849096"></trkpt>
+      <trkpt lat="54.367912" lon="-5.848847"></trkpt>
+      <trkpt lat="54.367961" lon="-5.848692"></trkpt>
+      <trkpt lat="54.368024" lon="-5.848395"></trkpt>
+      <trkpt lat="54.368040" lon="-5.848178"></trkpt>
+      <trkpt lat="54.368037" lon="-5.847898"></trkpt>
+      <trkpt lat="54.368041" lon="-5.847765"></trkpt>
+      <trkpt lat="54.368048" lon="-5.847675"></trkpt>
+      <trkpt lat="54.368048" lon="-5.847675"></trkpt>
+      <trkpt lat="54.368072" lon="-5.847599"></trkpt>
+      <trkpt lat="54.368072" lon="-5.847599"></trkpt>
+      <trkpt lat="54.368131" lon="-5.847450"></trkpt>
+      <trkpt lat="54.368236" lon="-5.847272"></trkpt>
+      <trkpt lat="54.368307" lon="-5.847183"></trkpt>
+      <trkpt lat="54.368383" lon="-5.847079"></trkpt>
+      <trkpt lat="54.368406" lon="-5.846980"></trkpt>
+      <trkpt lat="54.368635" lon="-5.845954"></trkpt>
+      <trkpt lat="54.368622" lon="-5.845882"></trkpt>
+      <trkpt lat="54.368609" lon="-5.845855"></trkpt>
+      <trkpt lat="54.368601" lon="-5.845830"></trkpt>
+      <trkpt lat="54.368844" lon="-5.844956"></trkpt>
+      <trkpt lat="54.368868" lon="-5.844831"></trkpt>
+  </trkseg></trk></gpx>

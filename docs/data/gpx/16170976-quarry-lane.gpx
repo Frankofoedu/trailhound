@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Quarry Lane</name><desc>OSM relation 16170976; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Quarry Lane</name><type>foot</type><trkseg>
+      <trkpt lat="54.260190" lon="-5.844665"></trkpt>
+      <trkpt lat="54.260188" lon="-5.844774"></trkpt>
+      <trkpt lat="54.260124" lon="-5.845076"></trkpt>
+      <trkpt lat="54.260117" lon="-5.845129"></trkpt>
+      <trkpt lat="54.260111" lon="-5.845189"></trkpt>
+      <trkpt lat="54.260090" lon="-5.845394"></trkpt>
+      <trkpt lat="54.260072" lon="-5.845653"></trkpt>
+      <trkpt lat="54.260066" lon="-5.845718"></trkpt>
+      <trkpt lat="54.260066" lon="-5.845718"></trkpt>
+      <trkpt lat="54.260058" lon="-5.845912"></trkpt>
+      <trkpt lat="54.260027" lon="-5.847380"></trkpt>
+      <trkpt lat="54.260042" lon="-5.847922"></trkpt>
+      <trkpt lat="54.260055" lon="-5.848026"></trkpt>
+      <trkpt lat="54.260072" lon="-5.848161"></trkpt>
+      <trkpt lat="54.260221" lon="-5.848868"></trkpt>
+      <trkpt lat="54.260415" lon="-5.849716"></trkpt>
+      <trkpt lat="54.260415" lon="-5.849716"></trkpt>
+      <trkpt lat="54.260438" lon="-5.849815"></trkpt>
+      <trkpt lat="54.260449" lon="-5.849920"></trkpt>
+      <trkpt lat="54.260462" lon="-5.850024"></trkpt>
+      <trkpt lat="54.260190" lon="-5.844665"></trkpt>
+      <trkpt lat="54.260192" lon="-5.844609"></trkpt>
+      <trkpt lat="54.260837" lon="-5.842436"></trkpt>
+      <trkpt lat="54.260837" lon="-5.842436"></trkpt>
+      <trkpt lat="54.260797" lon="-5.842158"></trkpt>
+  </trkseg></trk></gpx>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Unnamed route</name><desc>OSM relation 16016467; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Unnamed route</name><type>foot</type><trkseg>
+      <trkpt lat="54.289321" lon="-5.720359"></trkpt>
+      <trkpt lat="54.289329" lon="-5.720447"></trkpt>
+      <trkpt lat="54.289355" lon="-5.720744"></trkpt>
+      <trkpt lat="54.289375" lon="-5.720991"></trkpt>
+      <trkpt lat="54.289387" lon="-5.721132"></trkpt>
+      <trkpt lat="54.289387" lon="-5.721132"></trkpt>
+      <trkpt lat="54.289585" lon="-5.723567"></trkpt>
+      <trkpt lat="54.289684" lon="-5.724838"></trkpt>
+      <trkpt lat="54.290121" lon="-5.724917"></trkpt>
+      <trkpt lat="54.290121" lon="-5.724917"></trkpt>
+      <trkpt lat="54.290126" lon="-5.724964"></trkpt>
+      <trkpt lat="54.290146" lon="-5.725008"></trkpt>
+      <trkpt lat="54.290200" lon="-5.725130"></trkpt>
+      <trkpt lat="54.290341" lon="-5.725340"></trkpt>
+      <trkpt lat="54.290504" lon="-5.725563"></trkpt>
+      <trkpt lat="54.290606" lon="-5.725709"></trkpt>
+  </trkseg></trk></gpx>

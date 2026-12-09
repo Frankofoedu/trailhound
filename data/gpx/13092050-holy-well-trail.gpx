@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Holy Well Trail</name><desc>OSM relation 13092050; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Holy Well Trail</name><type>foot</type><trkseg>
+      <trkpt lat="54.676129" lon="-7.864411"></trkpt>
+      <trkpt lat="54.676142" lon="-7.864520"></trkpt>
+      <trkpt lat="54.676145" lon="-7.865291"></trkpt>
+      <trkpt lat="54.675957" lon="-7.870356"></trkpt>
+      <trkpt lat="54.675781" lon="-7.874132"></trkpt>
+      <trkpt lat="54.675724" lon="-7.875362"></trkpt>
+      <trkpt lat="54.675731" lon="-7.876361"></trkpt>
+      <trkpt lat="54.675752" lon="-7.878091"></trkpt>
+      <trkpt lat="54.675738" lon="-7.879467"></trkpt>
+      <trkpt lat="54.675767" lon="-7.880570"></trkpt>
+      <trkpt lat="54.675816" lon="-7.881361"></trkpt>
+      <trkpt lat="54.675851" lon="-7.881745"></trkpt>
+      <trkpt lat="54.676133" lon="-7.881928"></trkpt>
+  </trkseg></trk></gpx>

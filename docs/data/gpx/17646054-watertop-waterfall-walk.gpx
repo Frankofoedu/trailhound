@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Watertop Waterfall Walk</name><desc>OSM relation 17646054; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Watertop Waterfall Walk</name><type>foot</type><trkseg>
+      <trkpt lat="55.175808" lon="-6.130393"></trkpt>
+      <trkpt lat="55.175811" lon="-6.130538"></trkpt>
+      <trkpt lat="55.175648" lon="-6.130755"></trkpt>
+      <trkpt lat="55.175650" lon="-6.130885"></trkpt>
+      <trkpt lat="55.175619" lon="-6.131025"></trkpt>
+      <trkpt lat="55.175619" lon="-6.131025"></trkpt>
+      <trkpt lat="55.175676" lon="-6.131080"></trkpt>
+      <trkpt lat="55.175676" lon="-6.131080"></trkpt>
+      <trkpt lat="55.175893" lon="-6.131024"></trkpt>
+      <trkpt lat="55.175756" lon="-6.131281"></trkpt>
+      <trkpt lat="55.175587" lon="-6.131580"></trkpt>
+      <trkpt lat="55.175341" lon="-6.131832"></trkpt>
+      <trkpt lat="55.175024" lon="-6.132266"></trkpt>
+      <trkpt lat="55.175144" lon="-6.132499"></trkpt>
+      <trkpt lat="55.175148" lon="-6.132636"></trkpt>
+      <trkpt lat="55.175098" lon="-6.132996"></trkpt>
+      <trkpt lat="55.174942" lon="-6.132879"></trkpt>
+      <trkpt lat="55.174875" lon="-6.132957"></trkpt>
+      <trkpt lat="55.174977" lon="-6.133171"></trkpt>
+      <trkpt lat="55.175117" lon="-6.133289"></trkpt>
+      <trkpt lat="55.175117" lon="-6.133289"></trkpt>
+      <trkpt lat="55.175091" lon="-6.133477"></trkpt>
+      <trkpt lat="55.175091" lon="-6.133477"></trkpt>
+      <trkpt lat="55.174680" lon="-6.133365"></trkpt>
+      <trkpt lat="55.174530" lon="-6.133431"></trkpt>
+      <trkpt lat="55.174344" lon="-6.133636"></trkpt>
+      <trkpt lat="55.174214" lon="-6.133828"></trkpt>
+      <trkpt lat="55.174098" lon="-6.133622"></trkpt>
+      <trkpt lat="55.173990" lon="-6.133259"></trkpt>
+      <trkpt lat="55.173970" lon="-6.133122"></trkpt>
+  </trkseg></trk></gpx>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Red Walk</name><desc>OSM relation 17543098; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Red Walk</name><type>foot</type><trkseg>
+      <trkpt lat="53.734716" lon="-6.906200"></trkpt>
+      <trkpt lat="53.735035" lon="-6.908642"></trkpt>
+      <trkpt lat="53.735678" lon="-6.914422"></trkpt>
+      <trkpt lat="53.739818" lon="-6.913189"></trkpt>
+      <trkpt lat="53.740196" lon="-6.914451"></trkpt>
+      <trkpt lat="53.740196" lon="-6.914451"></trkpt>
+      <trkpt lat="53.740271" lon="-6.914446"></trkpt>
+      <trkpt lat="53.740349" lon="-6.914493"></trkpt>
+      <trkpt lat="53.740392" lon="-6.914689"></trkpt>
+      <trkpt lat="53.740392" lon="-6.914689"></trkpt>
+      <trkpt lat="53.740579" lon="-6.915105"></trkpt>
+      <trkpt lat="53.740593" lon="-6.915093"></trkpt>
+      <trkpt lat="53.740719" lon="-6.914991"></trkpt>
+      <trkpt lat="53.740730" lon="-6.914976"></trkpt>
+      <trkpt lat="53.740734" lon="-6.914951"></trkpt>
+      <trkpt lat="53.740729" lon="-6.914926"></trkpt>
+      <trkpt lat="53.740717" lon="-6.914887"></trkpt>
+      <trkpt lat="53.740649" lon="-6.914702"></trkpt>
+      <trkpt lat="53.740635" lon="-6.914649"></trkpt>
+      <trkpt lat="53.740629" lon="-6.914597"></trkpt>
+      <trkpt lat="53.740630" lon="-6.914474"></trkpt>
+      <trkpt lat="53.740641" lon="-6.914098"></trkpt>
+      <trkpt lat="53.740641" lon="-6.913832"></trkpt>
+      <trkpt lat="53.740650" lon="-6.913714"></trkpt>
+      <trkpt lat="53.740647" lon="-6.913682"></trkpt>
+      <trkpt lat="53.740625" lon="-6.913630"></trkpt>
+      <trkpt lat="53.740595" lon="-6.913492"></trkpt>
+      <trkpt lat="53.740468" lon="-6.912932"></trkpt>
+      <trkpt lat="53.740218" lon="-6.911966"></trkpt>
+      <trkpt lat="53.740064" lon="-6.911444"></trkpt>
+      <trkpt lat="53.739876" lon="-6.910779"></trkpt>
+      <trkpt lat="53.739812" lon="-6.910469"></trkpt>
+      <trkpt lat="53.739727" lon="-6.909870"></trkpt>
+      <trkpt lat="53.739710" lon="-6.909628"></trkpt>
+      <trkpt lat="53.739729" lon="-6.909206"></trkpt>
+      <trkpt lat="53.739772" lon="-6.908704"></trkpt>
+      <trkpt lat="53.739806" lon="-6.908449"></trkpt>
+      <trkpt lat="53.739774" lon="-6.908432"></trkpt>
+  </trkseg></trk></gpx>

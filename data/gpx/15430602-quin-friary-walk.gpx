@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Quin Friary Walk</name><desc>OSM relation 15430602; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Quin Friary Walk</name><type>walking</type><trkseg>
+      <trkpt lat="52.817752" lon="-8.864155"></trkpt>
+      <trkpt lat="52.817819" lon="-8.864109"></trkpt>
+      <trkpt lat="52.817829" lon="-8.864102"></trkpt>
+      <trkpt lat="52.817906" lon="-8.864049"></trkpt>
+      <trkpt lat="52.818064" lon="-8.864015"></trkpt>
+      <trkpt lat="52.818350" lon="-8.863875"></trkpt>
+      <trkpt lat="52.818564" lon="-8.863682"></trkpt>
+      <trkpt lat="52.818825" lon="-8.863356"></trkpt>
+      <trkpt lat="52.819141" lon="-8.863294"></trkpt>
+      <trkpt lat="52.819182" lon="-8.863468"></trkpt>
+      <trkpt lat="52.819177" lon="-8.863568"></trkpt>
+      <trkpt lat="52.819153" lon="-8.863762"></trkpt>
+      <trkpt lat="52.819145" lon="-8.863905"></trkpt>
+      <trkpt lat="52.819135" lon="-8.864099"></trkpt>
+      <trkpt lat="52.819202" lon="-8.864503"></trkpt>
+      <trkpt lat="52.819188" lon="-8.864705"></trkpt>
+      <trkpt lat="52.819131" lon="-8.864902"></trkpt>
+      <trkpt lat="52.819002" lon="-8.865396"></trkpt>
+      <trkpt lat="52.818859" lon="-8.865582"></trkpt>
+      <trkpt lat="52.818432" lon="-8.865800"></trkpt>
+      <trkpt lat="52.818369" lon="-8.865835"></trkpt>
+      <trkpt lat="52.819153" lon="-8.863762"></trkpt>
+      <trkpt lat="52.819177" lon="-8.863568"></trkpt>
+  </trkseg></trk></gpx>

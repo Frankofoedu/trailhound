@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Ards Forest - Sand Dune Trail</name><desc>OSM relation 11792532; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Ards Forest - Sand Dune Trail</name><type>foot</type><trkseg>
+      <trkpt lat="55.160795" lon="-7.886040"></trkpt>
+      <trkpt lat="55.161162" lon="-7.885882"></trkpt>
+      <trkpt lat="55.161306" lon="-7.885839"></trkpt>
+      <trkpt lat="55.161577" lon="-7.885699"></trkpt>
+      <trkpt lat="55.161786" lon="-7.885511"></trkpt>
+      <trkpt lat="55.161992" lon="-7.885276"></trkpt>
+      <trkpt lat="55.162443" lon="-7.885185"></trkpt>
+      <trkpt lat="55.162731" lon="-7.885013"></trkpt>
+      <trkpt lat="55.163051" lon="-7.884851"></trkpt>
+      <trkpt lat="55.163374" lon="-7.884589"></trkpt>
+      <trkpt lat="55.163695" lon="-7.884369"></trkpt>
+      <trkpt lat="55.164137" lon="-7.884198"></trkpt>
+      <trkpt lat="55.164410" lon="-7.884069"></trkpt>
+      <trkpt lat="55.164594" lon="-7.883892"></trkpt>
+      <trkpt lat="55.164805" lon="-7.883795"></trkpt>
+      <trkpt lat="55.165129" lon="-7.883752"></trkpt>
+      <trkpt lat="55.165418" lon="-7.883717"></trkpt>
+      <trkpt lat="55.160795" lon="-7.886040"></trkpt>
+      <trkpt lat="55.160337" lon="-7.886322"></trkpt>
+      <trkpt lat="55.160146" lon="-7.886557"></trkpt>
+      <trkpt lat="55.159876" lon="-7.887108"></trkpt>
+      <trkpt lat="55.159734" lon="-7.887551"></trkpt>
+      <trkpt lat="55.159650" lon="-7.888011"></trkpt>
+      <trkpt lat="55.159590" lon="-7.888484"></trkpt>
+      <trkpt lat="55.159589" lon="-7.888828"></trkpt>
+      <trkpt lat="55.159589" lon="-7.888828"></trkpt>
+      <trkpt lat="55.159295" lon="-7.888758"></trkpt>
+      <trkpt lat="55.159103" lon="-7.888730"></trkpt>
+  </trkseg></trk></gpx>

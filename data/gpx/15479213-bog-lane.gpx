@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Bog Lane</name><desc>OSM relation 15479213; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Bog Lane</name><type>foot</type><trkseg>
+      <trkpt lat="54.341954" lon="-5.842874"></trkpt>
+      <trkpt lat="54.341942" lon="-5.842907"></trkpt>
+      <trkpt lat="54.341919" lon="-5.842878"></trkpt>
+      <trkpt lat="54.341864" lon="-5.842823"></trkpt>
+      <trkpt lat="54.341695" lon="-5.842626"></trkpt>
+      <trkpt lat="54.341695" lon="-5.842626"></trkpt>
+      <trkpt lat="54.341660" lon="-5.842785"></trkpt>
+      <trkpt lat="54.341611" lon="-5.843219"></trkpt>
+      <trkpt lat="54.341537" lon="-5.843676"></trkpt>
+      <trkpt lat="54.341489" lon="-5.843899"></trkpt>
+      <trkpt lat="54.341442" lon="-5.844013"></trkpt>
+      <trkpt lat="54.341360" lon="-5.844200"></trkpt>
+      <trkpt lat="54.341327" lon="-5.844315"></trkpt>
+      <trkpt lat="54.341306" lon="-5.844477"></trkpt>
+      <trkpt lat="54.341272" lon="-5.844877"></trkpt>
+      <trkpt lat="54.341126" lon="-5.845263"></trkpt>
+      <trkpt lat="54.341029" lon="-5.845465"></trkpt>
+      <trkpt lat="54.340957" lon="-5.845606"></trkpt>
+      <trkpt lat="54.340722" lon="-5.846154"></trkpt>
+      <trkpt lat="54.340362" lon="-5.847498"></trkpt>
+      <trkpt lat="54.340259" lon="-5.847924"></trkpt>
+      <trkpt lat="54.340204" lon="-5.848146"></trkpt>
+      <trkpt lat="54.340169" lon="-5.848299"></trkpt>
+      <trkpt lat="54.340119" lon="-5.848635"></trkpt>
+      <trkpt lat="54.340010" lon="-5.849284"></trkpt>
+  </trkseg></trk></gpx>

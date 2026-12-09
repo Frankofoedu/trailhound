@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Ballypatrick Forest Trails - 1 Cairn Trail</name><desc>OSM relation 1477812; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Ballypatrick Forest Trails - 1 Cairn Trail</name><type>hiking</type><trkseg>
+      <trkpt lat="55.148123" lon="-6.145855"></trkpt>
+      <trkpt lat="55.148127" lon="-6.145257"></trkpt>
+      <trkpt lat="55.148572" lon="-6.143775"></trkpt>
+      <trkpt lat="55.148572" lon="-6.143775"></trkpt>
+      <trkpt lat="55.147271" lon="-6.142372"></trkpt>
+  </trkseg></trk></gpx>

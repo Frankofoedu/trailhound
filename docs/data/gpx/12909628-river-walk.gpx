@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>River Walk</name><desc>OSM relation 12909628; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>River Walk</name><type>foot</type><trkseg>
+      <trkpt lat="53.093118" lon="-7.907890"></trkpt>
+      <trkpt lat="53.093122" lon="-7.907828"></trkpt>
+      <trkpt lat="53.093245" lon="-7.907466"></trkpt>
+      <trkpt lat="53.093270" lon="-7.907278"></trkpt>
+      <trkpt lat="53.093259" lon="-7.907116"></trkpt>
+      <trkpt lat="53.093245" lon="-7.906772"></trkpt>
+      <trkpt lat="53.093314" lon="-7.906451"></trkpt>
+      <trkpt lat="53.093489" lon="-7.906045"></trkpt>
+      <trkpt lat="53.093743" lon="-7.905605"></trkpt>
+      <trkpt lat="53.093915" lon="-7.905315"></trkpt>
+      <trkpt lat="53.093951" lon="-7.905099"></trkpt>
+      <trkpt lat="53.093951" lon="-7.905099"></trkpt>
+      <trkpt lat="53.094003" lon="-7.905101"></trkpt>
+      <trkpt lat="53.094053" lon="-7.904964"></trkpt>
+      <trkpt lat="53.094082" lon="-7.904854"></trkpt>
+      <trkpt lat="53.094145" lon="-7.904384"></trkpt>
+      <trkpt lat="53.094171" lon="-7.903998"></trkpt>
+      <trkpt lat="53.094208" lon="-7.903389"></trkpt>
+      <trkpt lat="53.094230" lon="-7.903228"></trkpt>
+      <trkpt lat="53.094343" lon="-7.902727"></trkpt>
+      <trkpt lat="53.094501" lon="-7.902121"></trkpt>
+      <trkpt lat="53.094570" lon="-7.901783"></trkpt>
+      <trkpt lat="53.094688" lon="-7.901412"></trkpt>
+      <trkpt lat="53.094781" lon="-7.901192"></trkpt>
+      <trkpt lat="53.094839" lon="-7.901120"></trkpt>
+      <trkpt lat="53.094994" lon="-7.901032"></trkpt>
+      <trkpt lat="53.095203" lon="-7.900970"></trkpt>
+      <trkpt lat="53.095286" lon="-7.900892"></trkpt>
+  </trkseg></trk></gpx>

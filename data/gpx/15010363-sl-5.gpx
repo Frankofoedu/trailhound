@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Slí 5</name><desc>OSM relation 15010363; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Slí 5</name><type>walking</type><trkseg>
+      <trkpt lat="52.545155" lon="-6.965424"></trkpt>
+      <trkpt lat="52.545164" lon="-6.965279"></trkpt>
+      <trkpt lat="52.545147" lon="-6.964577"></trkpt>
+      <trkpt lat="52.545121" lon="-6.964250"></trkpt>
+      <trkpt lat="52.544994" lon="-6.963454"></trkpt>
+      <trkpt lat="52.544860" lon="-6.962735"></trkpt>
+      <trkpt lat="52.544590" lon="-6.961661"></trkpt>
+      <trkpt lat="52.544550" lon="-6.961492"></trkpt>
+      <trkpt lat="52.544386" lon="-6.960799"></trkpt>
+      <trkpt lat="52.544362" lon="-6.960694"></trkpt>
+      <trkpt lat="52.544195" lon="-6.959935"></trkpt>
+  </trkseg></trk></gpx>

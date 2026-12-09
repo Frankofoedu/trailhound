@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Bohill Forest</name><desc>OSM relation 16358619; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Bohill Forest</name><type>foot</type><trkseg>
+      <trkpt lat="54.345942" lon="-5.851195"></trkpt>
+      <trkpt lat="54.345946" lon="-5.851419"></trkpt>
+      <trkpt lat="54.345925" lon="-5.851648"></trkpt>
+      <trkpt lat="54.345841" lon="-5.851724"></trkpt>
+      <trkpt lat="54.345767" lon="-5.851843"></trkpt>
+      <trkpt lat="54.345767" lon="-5.851843"></trkpt>
+      <trkpt lat="54.345620" lon="-5.852166"></trkpt>
+      <trkpt lat="54.345490" lon="-5.852480"></trkpt>
+      <trkpt lat="54.345276" lon="-5.852755"></trkpt>
+      <trkpt lat="54.345213" lon="-5.852864"></trkpt>
+      <trkpt lat="54.345251" lon="-5.853282"></trkpt>
+      <trkpt lat="54.345355" lon="-5.853535"></trkpt>
+      <trkpt lat="54.345498" lon="-5.853727"></trkpt>
+      <trkpt lat="54.345564" lon="-5.853836"></trkpt>
+      <trkpt lat="54.345607" lon="-5.854068"></trkpt>
+      <trkpt lat="54.345610" lon="-5.854294"></trkpt>
+      <trkpt lat="54.345610" lon="-5.854294"></trkpt>
+      <trkpt lat="54.345298" lon="-5.854315"></trkpt>
+      <trkpt lat="54.344997" lon="-5.854443"></trkpt>
+      <trkpt lat="54.344707" lon="-5.854823"></trkpt>
+      <trkpt lat="54.344374" lon="-5.854767"></trkpt>
+      <trkpt lat="54.344093" lon="-5.854745"></trkpt>
+      <trkpt lat="54.343912" lon="-5.854743"></trkpt>
+      <trkpt lat="54.343702" lon="-5.854684"></trkpt>
+      <trkpt lat="54.343184" lon="-5.854521"></trkpt>
+      <trkpt lat="54.343184" lon="-5.854521"></trkpt>
+      <trkpt lat="54.342975" lon="-5.854404"></trkpt>
+      <trkpt lat="54.342411" lon="-5.854268"></trkpt>
+      <trkpt lat="54.342276" lon="-5.854194"></trkpt>
+  </trkseg></trk></gpx>

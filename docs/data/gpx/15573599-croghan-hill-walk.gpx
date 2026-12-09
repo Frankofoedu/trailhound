@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Croghan Hill Walk</name><desc>OSM relation 15573599; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Croghan Hill Walk</name><type>hiking</type><trkseg>
+      <trkpt lat="53.343193" lon="-7.278013"></trkpt>
+      <trkpt lat="53.343153" lon="-7.278162"></trkpt>
+      <trkpt lat="53.343086" lon="-7.278294"></trkpt>
+      <trkpt lat="53.342903" lon="-7.278645"></trkpt>
+      <trkpt lat="53.342883" lon="-7.278684"></trkpt>
+      <trkpt lat="53.342798" lon="-7.278846"></trkpt>
+      <trkpt lat="53.342688" lon="-7.279067"></trkpt>
+      <trkpt lat="53.342624" lon="-7.279157"></trkpt>
+      <trkpt lat="53.342582" lon="-7.279178"></trkpt>
+      <trkpt lat="53.342222" lon="-7.279247"></trkpt>
+      <trkpt lat="53.341675" lon="-7.279353"></trkpt>
+      <trkpt lat="53.341409" lon="-7.279405"></trkpt>
+      <trkpt lat="53.341250" lon="-7.279459"></trkpt>
+      <trkpt lat="53.341066" lon="-7.279492"></trkpt>
+      <trkpt lat="53.340864" lon="-7.279520"></trkpt>
+      <trkpt lat="53.340817" lon="-7.279530"></trkpt>
+      <trkpt lat="53.343193" lon="-7.278013"></trkpt>
+      <trkpt lat="53.343207" lon="-7.277946"></trkpt>
+      <trkpt lat="53.343207" lon="-7.277946"></trkpt>
+      <trkpt lat="53.343660" lon="-7.277871"></trkpt>
+      <trkpt lat="53.344429" lon="-7.277744"></trkpt>
+      <trkpt lat="53.344837" lon="-7.277624"></trkpt>
+      <trkpt lat="53.344869" lon="-7.277863"></trkpt>
+      <trkpt lat="53.344963" lon="-7.277896"></trkpt>
+      <trkpt lat="53.346066" lon="-7.276489"></trkpt>
+      <trkpt lat="53.346099" lon="-7.278304"></trkpt>
+      <trkpt lat="53.345695" lon="-7.278145"></trkpt>
+      <trkpt lat="53.345008" lon="-7.278084"></trkpt>
+      <trkpt lat="53.344869" lon="-7.277863"></trkpt>
+  </trkseg></trk></gpx>

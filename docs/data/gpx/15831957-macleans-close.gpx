@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Macleans Close</name><desc>OSM relation 15831957; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Macleans Close</name><type>foot</type><trkseg>
+      <trkpt lat="54.222327" lon="-5.997415"></trkpt>
+      <trkpt lat="54.222429" lon="-5.997322"></trkpt>
+      <trkpt lat="54.222556" lon="-5.997258"></trkpt>
+      <trkpt lat="54.222863" lon="-5.997205"></trkpt>
+      <trkpt lat="54.223192" lon="-5.997235"></trkpt>
+      <trkpt lat="54.223740" lon="-5.997334"></trkpt>
+      <trkpt lat="54.224388" lon="-5.997396"></trkpt>
+      <trkpt lat="54.224647" lon="-5.997211"></trkpt>
+      <trkpt lat="54.224770" lon="-5.997186"></trkpt>
+      <trkpt lat="54.225044" lon="-5.997272"></trkpt>
+      <trkpt lat="54.225202" lon="-5.997309"></trkpt>
+      <trkpt lat="54.225490" lon="-5.997272"></trkpt>
+      <trkpt lat="54.225807" lon="-5.997248"></trkpt>
+      <trkpt lat="54.226225" lon="-5.997371"></trkpt>
+      <trkpt lat="54.226456" lon="-5.997433"></trkpt>
+      <trkpt lat="54.226967" lon="-5.997470"></trkpt>
+      <trkpt lat="54.227479" lon="-5.997223"></trkpt>
+      <trkpt lat="54.227921" lon="-5.996835"></trkpt>
+  </trkseg></trk></gpx>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Mountain Grove Loop</name><desc>OSM relation 15270845; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Mountain Grove Loop</name><type>hiking</type><trkseg>
+      <trkpt lat="52.373372" lon="-7.305100"></trkpt>
+      <trkpt lat="52.373442" lon="-7.305065"></trkpt>
+      <trkpt lat="52.373540" lon="-7.304989"></trkpt>
+      <trkpt lat="52.373628" lon="-7.304871"></trkpt>
+      <trkpt lat="52.373634" lon="-7.304861"></trkpt>
+      <trkpt lat="52.373765" lon="-7.304621"></trkpt>
+      <trkpt lat="52.373892" lon="-7.304384"></trkpt>
+      <trkpt lat="52.374051" lon="-7.304153"></trkpt>
+      <trkpt lat="52.374194" lon="-7.303925"></trkpt>
+      <trkpt lat="52.374505" lon="-7.303599"></trkpt>
+      <trkpt lat="52.374688" lon="-7.303466"></trkpt>
+      <trkpt lat="52.373388" lon="-7.304566"></trkpt>
+      <trkpt lat="52.373373" lon="-7.304524"></trkpt>
+      <trkpt lat="52.373344" lon="-7.304483"></trkpt>
+      <trkpt lat="52.373306" lon="-7.304469"></trkpt>
+      <trkpt lat="52.373266" lon="-7.304474"></trkpt>
+      <trkpt lat="52.373209" lon="-7.304512"></trkpt>
+  </trkseg></trk></gpx>

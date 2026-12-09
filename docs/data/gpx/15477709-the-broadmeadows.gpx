@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>The Broadmeadows</name><desc>OSM relation 15477709; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>The Broadmeadows</name><type>foot</type><trkseg>
+      <trkpt lat="54.406658" lon="-5.658861"></trkpt>
+      <trkpt lat="54.406683" lon="-5.658813"></trkpt>
+      <trkpt lat="54.406686" lon="-5.658806"></trkpt>
+      <trkpt lat="54.406943" lon="-5.658393"></trkpt>
+      <trkpt lat="54.406943" lon="-5.658393"></trkpt>
+      <trkpt lat="54.407031" lon="-5.658269"></trkpt>
+      <trkpt lat="54.407031" lon="-5.658269"></trkpt>
+      <trkpt lat="54.407207" lon="-5.658005"></trkpt>
+      <trkpt lat="54.407320" lon="-5.657823"></trkpt>
+      <trkpt lat="54.408562" lon="-5.656008"></trkpt>
+      <trkpt lat="54.408861" lon="-5.655595"></trkpt>
+      <trkpt lat="54.409962" lon="-5.654041"></trkpt>
+      <trkpt lat="54.410525" lon="-5.653234"></trkpt>
+      <trkpt lat="54.410999" lon="-5.652554"></trkpt>
+  </trkseg></trk></gpx>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Sloughan Glen Walk</name><desc>OSM relation 13217354; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Sloughan Glen Walk</name><type>foot</type><trkseg>
+      <trkpt lat="54.614557" lon="-7.576951"></trkpt>
+      <trkpt lat="54.614632" lon="-7.576833"></trkpt>
+      <trkpt lat="54.614735" lon="-7.576731"></trkpt>
+      <trkpt lat="54.614921" lon="-7.576624"></trkpt>
+      <trkpt lat="54.615036" lon="-7.576516"></trkpt>
+      <trkpt lat="54.615154" lon="-7.576473"></trkpt>
+      <trkpt lat="54.615207" lon="-7.576265"></trkpt>
+      <trkpt lat="54.615241" lon="-7.576072"></trkpt>
+      <trkpt lat="54.615263" lon="-7.575895"></trkpt>
+      <trkpt lat="54.615234" lon="-7.575600"></trkpt>
+      <trkpt lat="54.615229" lon="-7.575288"></trkpt>
+      <trkpt lat="54.615173" lon="-7.574869"></trkpt>
+      <trkpt lat="54.615179" lon="-7.574714"></trkpt>
+      <trkpt lat="54.615238" lon="-7.574601"></trkpt>
+      <trkpt lat="54.615325" lon="-7.574494"></trkpt>
+      <trkpt lat="54.615384" lon="-7.574339"></trkpt>
+      <trkpt lat="54.615356" lon="-7.574141"></trkpt>
+      <trkpt lat="54.615297" lon="-7.573914"></trkpt>
+      <trkpt lat="54.615210" lon="-7.573700"></trkpt>
+      <trkpt lat="54.615154" lon="-7.573346"></trkpt>
+      <trkpt lat="54.615120" lon="-7.573126"></trkpt>
+      <trkpt lat="54.615114" lon="-7.572983"></trkpt>
+      <trkpt lat="54.615081" lon="-7.572744"></trkpt>
+  </trkseg></trk></gpx>

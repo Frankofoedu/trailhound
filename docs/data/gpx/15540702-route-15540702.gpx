@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="trailhound" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Unnamed route</name><desc>OSM relation 15540702; data (c) OpenStreetMap contributors, ODbL</desc></metadata>
+  <trk><name>Unnamed route</name><type>hiking</type><trkseg>
+      <trkpt lat="53.774359" lon="-9.629710"></trkpt>
+      <trkpt lat="53.774352" lon="-9.629834"></trkpt>
+      <trkpt lat="53.774344" lon="-9.629950"></trkpt>
+      <trkpt lat="53.774157" lon="-9.630080"></trkpt>
+      <trkpt lat="53.774003" lon="-9.630256"></trkpt>
+      <trkpt lat="53.773941" lon="-9.630547"></trkpt>
+      <trkpt lat="53.773827" lon="-9.633242"></trkpt>
+      <trkpt lat="53.773827" lon="-9.633272"></trkpt>
+      <trkpt lat="53.773994" lon="-9.634909"></trkpt>
+      <trkpt lat="53.773962" lon="-9.635584"></trkpt>
+      <trkpt lat="53.774017" lon="-9.637949"></trkpt>
+      <trkpt lat="53.774254" lon="-9.639108"></trkpt>
+      <trkpt lat="53.774290" lon="-9.640129"></trkpt>
+  </trkseg></trk></gpx>
