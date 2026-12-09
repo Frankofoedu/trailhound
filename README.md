@@ -37,3 +37,32 @@ So: browse/search/GPX download can be a web app; recording + health sync needs a
 
 OSM data © OpenStreetMap contributors, ODbL. Attribution required; derived databases share-alike.
 
+
+## Status — 2026-12-09
+
+Live: https://frankofoedu.github.io/trailhound/
+
+Working: 961 OSM hiking routes (883 named), GPX per route, map with all routes + clusters,
+filters (difficulty, length, climb, route type, features, paved, dog, day hikes, my trails),
+detail sheet (Google Maps directions, GPX download, in-app GPS recording),
+Wikimedia Commons photos, place search, save/complete/rating/notes in localStorage.
+
+Known issues / next:
+- 43 routes are long-distance superroutes (>60 km, e.g. Ulster Way 1789 km). Flagged long_distance;
+  "Day hikes only" hides them. Proper fix is splitting them into stages.
+- 78 unnamed route relations are hidden from the UI.
+- Elevation comes from opentopodata (EU-DEM) sampled at ~50 points; gain is approximate.
+- County is nearest-centroid, so border trails can be mislabelled.
+- Browser recording stops when the tab is backgrounded; the native Android app is needed for real hikes.
+- Health Connect / Samsung Health integration not started (Android only).
+- Save state is per-browser localStorage, not synced.
+
+## Updating the data
+
+    sh scripts/build-national.sh     # download extract, filter, resolve members, ingest
+    node scripts/enrich-national.mjs # elevation + difficulty (rate-limited)
+    node scripts/build-routes-geojson.mjs
+    sh scripts/build-site.sh         # copy into docs/
+    node scripts/validate.mjs        # must print OK
+    git commit -am "data" && git push
+

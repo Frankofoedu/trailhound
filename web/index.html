@@ -90,7 +90,7 @@ input[type=range]{flex:1;accent-color:#2f6b3a}
     </header>
     <div id="filters"></div>
     <div id="list"></div>
-    <div class="foot">build 16 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
+    <div class="foot">build 17 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
   </aside>
   <div id="map"></div>
   <div id="detail" hidden></div>
@@ -119,7 +119,7 @@ function isSaved(id){ return !!mine.saved[id]; }
 function isDone(id){ return !!mine.done[id]; }
 function toggleSave(id){ if (mine.saved[id]) delete mine.saved[id]; else mine.saved[id] = Date.now(); persist(); }
 function toggleDone(id){ if (mine.done[id]) delete mine.done[id]; else mine.done[id] = Date.now(); persist(); }
-const F = { diff: new Set(), route: new Set(), feat: new Set(), paved: false, dog: false, my: null };
+const F = { diff: new Set(), route: new Set(), feat: new Set(), paved: false, dog: false, my: null, dayOnly: false };
 const LIMITS = { km: 100, up: 1000 };
 const state = { km: 100, up: 1000, maxDist: 0, pos: null, county: '', sort: 'name', shown: 60 }; const PAGE = 60;
 const NAMES = { forest:'Forest', lake:'Lake', river:'River', waterfall:'Waterfall', views:'Views', beach:'Beach', cave:'Cave', historic:'Historic', pub:'Pub', park:'Park', hot_spring:'Hot springs' };
@@ -231,7 +231,7 @@ function build(){
     (hasElev ? sec('Elevation gain up to <span id="upv">' + state.up + '</span> m', '<div class="range"><input type="range" id="up" min="0" max="' + state.up + '" step="25" value="' + state.up + '"></div>') : sec('Elevation gain', '<div class="meta">waiting for elevation data</div>')) +
     sec('Features', '<div class="chips">' + feats.map(f => chip('feat', f, NAMES[f] || f, featCount[f])).join('') + '</div>') +
     sec('My trails', '<div class="chips">' + [['saved','Saved'],['unsaved','Not saved'],['done','Completed'],['undone','Not completed']].map(x => '<button class="chip' + (F.my === x[0] ? ' on' : '') + '" data-k="my" data-v="' + x[0] + '">' + x[1] + '</button>').join('') + '</div>') +
-sec('Access', '<div class="chips"><button class="chip' + (F.paved ? ' on' : '') + '" data-k="paved">Paved only</button><button class="chip' + (F.dog ? ' on' : '') + '" data-k="dog">Dog friendly</button></div>');
+sec('Access', '<div class="chips"><button class="chip' + (F.dayOnly ? ' on' : '') + '" data-k="day">Day hikes only</button><button class="chip' + (F.paved ? ' on' : '') + '" data-k="paved">Paved only</button><button class="chip' + (F.dog ? ' on' : '') + '" data-k="dog">Dog friendly</button></div>');
 
   document.getElementById('county').onchange = e => { state.county = e.target.value; render(); };
   document.getElementById('sort').onchange = e => { state.sort = e.target.value; render(); };
@@ -272,6 +272,7 @@ function pass(t){
   const q = document.getElementById('q').value.toLowerCase().trim();
   if (q && !(t.name || '').toLowerCase().includes(q)) return false;
   if (state.county && t.county !== state.county) return false;
+if (F.dayOnly && t.long_distance) return false;
 if (F.my === 'saved' && !isSaved(t.id)) return false;
 if (F.my === 'unsaved' && isSaved(t.id)) return false;
 if (F.my === 'done' && !isDone(t.id)) return false;
@@ -307,7 +308,7 @@ function render(){
       '<div class="row"><div class="name">' + (t.name || 'Unnamed route') + '</div><div style="display:flex;gap:4px;align-items:center">' +
       (t.difficulty ? '<div class="badge b-' + t.difficulty + '">' + t.difficulty + '</div>' : '') +
       '<button class="ico" data-save="' + t.id + '" title="Save">' + (isSaved(t.id) ? '♥' : '♡') + '</button></div></div>' +
-      '<div class="meta">' + t.distance_km + ' km · ' + (t.elevation_gain_m != null ? '+' + t.elevation_gain_m + ' m' : 'elev n/a') + ' · ' + Math.round(t.wooded_share * 100) + '% wooded · ' + t.route_type.replace(/-/g, ' ') + (t.county ? ' · ' + t.county : '') + (distTo(t) !== null ? ' · ' + distTo(t).toFixed(1) + ' km away' : '') + '</div>' +
+      '<div class="meta">' + t.distance_km + ' km · ' + (t.elevation_gain_m != null ? '+' + t.elevation_gain_m + ' m' : 'elev n/a') + ' · ' + Math.round(t.wooded_share * 100) + '% wooded · ' + t.route_type.replace(/-/g, ' ') + (t.county ? ' · ' + t.county : '') + (t.long_distance ? ' · long-distance' : '') + (distTo(t) !== null ? ' · ' + distTo(t).toFixed(1) + ' km away' : '') + '</div>' +
       '<div class="tags">' + tags + '</div>' +
       '<div class="bar"><i style="width:' + Math.round(t.wooded_share * 100) + '%"></i></div>';
     c.onclick = () => openDetail(t);
@@ -490,6 +491,7 @@ function onChipClick(e){
   if (!k) return;
   if (k === 'dist') { const n = +v; state.maxDist = state.maxDist === n ? 0 : n; state.shown = PAGE; build(); render(); return; }
   if (k === 'my') { F.my = F.my === v ? null : v; build(); render(); return; }
+if (k === 'day') { F.dayOnly = !F.dayOnly; b.classList.toggle('on'); state.shown = PAGE; render(); return; }
 if (k === 'paved') F.paved = !F.paved;
   else if (k === 'dog') F.dog = !F.dog;
   else F[k].has(v) ? F[k].delete(v) : F[k].add(v);
