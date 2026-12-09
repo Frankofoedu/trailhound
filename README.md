@@ -1,68 +1,89 @@
 # Trailhound
 
-A personal trail finder: ingest open GPX/routes, index them by metadata, browse on a map, and (later) record hikes into Samsung Health.
+**Find and hike Irish trails. No account, no subscription, no server.**
 
-## What exists now (2026-12-09)
+Trailhound is an open trail catalogue for Ireland built from OpenStreetMap: 961 hiking routes with geometry, distance, climb, difficulty, terrain and features, plus GPX export and in-app hike recording. It runs as a static site and installs nothing.
 
-- `scripts/ingest-bbox.mjs` — pulls an OSM bbox via the free OSM API, finds `route=hiking|foot` relations, stitches member ways into a track, computes distance, computes `wooded_share` by intersecting the track with OSM `landuse=forest` / `natural=wood` polygons, writes GPX + `data/index.json`.
-- `web/index.html` — MapLibre UI: search by name, filter by wooded share and distance, click a trail to draw its GPX and fit bounds.
-- 12 trails from the Glendalough/Wicklow bbox as a working sample.
+[Live app](https://frankofoedu.github.io/trailhound/) · [Report a bug](https://github.com/Frankofoedu/trailhound/issues)
 
-Run:
+## What it does
 
-```
-node scripts/ingest-bbox.mjs 52.95 -6.42 53.01 -6.28
-python3 -m http.server 8099   # then open /web/
-```
+- **Browse 883 named trails** across all 32 counties, with the 78 unnamed OSM fragments hidden.
+- **Filter on what matters outdoors**: difficulty, length, elevation gain, route type (loop / out-and-back / point-to-point), features (forest, lake, river, waterfall, views, beach, cave, historic, pub), paved, dog-friendly, day hikes only.
+- **See every route on the map**, coloured by difficulty, with clustered pins and tap-to-open detail.
+- **Search by place** — "Killarney" recentres the map and sorts everything by distance from there.
+- **Trail sheet** with stats, photo strip from Wikimedia Commons, Google Maps driving directions to the trailhead, GPX download, and **Start hike** recording.
+- **Personal lists**: save, mark completed, rate, and keep private notes. Stored on your device.
 
-## Source strategy
+## Design principles
 
-- **OSM route relations** are the only large, legally clean GPX corpus (ODbL). Overpass API is banned from this host, so country-scale ingest should use the Geofabrik Ireland extract (~420 MB) processed locally, not public Overpass.
-- Wikiloc / AllTrails / Komoot GPX: do not scrape. ToS + copyright. REA can study app behaviour, not lift content.
-- No photos in OSM. Use Mapillary (CC-BY-SA) or Wikimedia Commons geosearch, or user uploads.
+- **Static first.** Trail data is 27 MB total, so it ships as files, not queries. No backend, no database, no auth, no running costs.
+- **Honest data.** Difficulty is computed from distance and climb, not invented. Missing values stay missing rather than defaulting to zero. Licences and attributions are carried through.
+- **Device-owned personal data.** Saves, ratings, notes and recordings never leave the phone. That keeps health-adjacent data out of scope for a server.
 
-## Metadata model (per trail)
+## Data
 
-`id, name, ref, network, distance_km, points, wooded_share, sac_scale, surface, osm_url, description, symbol, file`
+| Source | Used for | Licence |
+| --- | --- | --- |
+| [OpenStreetMap](https://www.openstreetmap.org/) via Geofabrik | Route relations, forest polygons, POIs | ODbL 1.0 |
+| [EU-DEM v1.1](https://www.opentopodata.org/) via OpenTopoData | Elevation gain and high point | Copernicus / EU-DEM |
+| [Wikimedia Commons](https://commons.wikimedia.org/) | Trailhead photos | CC licences, per image |
+| [Nominatim](https://nominatim.openstreetmap.org/) | Place search | ODbL |
 
-Derived candidates next: elevation gain (Copernicus DEM), loop vs out-and-back (start/end distance), nearest town, difficulty, surface mix, water/views POIs.
+Trail data is derived from OpenStreetMap and is therefore ODbL: attribution is required and derived databases are share-alike.
 
-## Health integration (important)
+## How it works
 
-Third-party apps cannot write directly into Samsung Health. The supported route is Android **Health Connect**: write an `ExerciseSessionRecord` (activity type hiking) plus `ExerciseRoute` and let Samsung Health read it. Samsung's own Health Data SDK is partner-gated.
+The app is one page and a data directory:
 
-So: browse/search/GPX download can be a web app; recording + health sync needs a native Android app (Kotlin + Health Connect). A PWA cannot write to Health Connect.
+    web/index.html              single-page app (vanilla JS + MapLibre GL)
+    data/index.json             trail metadata, 961 records
+    data/routes.geojson         simplified geometry for the map layer
+    data/gpx/<id>-<slug>.gpx    one file per route
 
-## Licensing
+Build pipeline (Node, plus osmium-tool):
 
-OSM data © OpenStreetMap contributors, ODbL. Attribution required; derived databases share-alike.
+    scripts/build-national.sh          Geofabrik extract -> filter -> resolve members -> ingest
+    scripts/enrich-national.mjs        elevation + difficulty, rate-limited to 1 req/s
+    scripts/build-routes-geojson.mjs   simplify geometry for the map
+    scripts/build-site.sh              assemble the docs/ publish root
+    scripts/validate.mjs               schema, GPX and geometry checks (exit 1 on failure)
 
+## Running locally
 
-## Status — 2026-12-09
+    python3 -m http.server 8099
+    # open http://localhost:8099/web/
 
-Live: https://frankofoedu.github.io/trailhound/
+Rebuilding the catalogue from scratch (needs about 1 GB free and 10 minutes):
 
-Working: 961 OSM hiking routes (883 named), GPX per route, map with all routes + clusters,
-filters (difficulty, length, climb, route type, features, paved, dog, day hikes, my trails),
-detail sheet (Google Maps directions, GPX download, in-app GPS recording),
-Wikimedia Commons photos, place search, save/complete/rating/notes in localStorage.
-
-Known issues / next:
-- 43 routes are long-distance superroutes (>60 km, e.g. Ulster Way 1789 km). Flagged long_distance;
-  "Day hikes only" hides them. Proper fix is splitting them into stages.
-- 78 unnamed route relations are hidden from the UI.
-- Elevation comes from opentopodata (EU-DEM) sampled at ~50 points; gain is approximate.
-- County is nearest-centroid, so border trails can be mislabelled.
-- Browser recording stops when the tab is backgrounded; the native Android app is needed for real hikes.
-- Health Connect / Samsung Health integration not started (Android only).
-- Save state is per-browser localStorage, not synced.
-
-## Updating the data
-
-    sh scripts/build-national.sh     # download extract, filter, resolve members, ingest
-    node scripts/enrich-national.mjs # elevation + difficulty (rate-limited)
+    sh scripts/build-national.sh
+    node scripts/enrich-national.mjs
     node scripts/build-routes-geojson.mjs
-    sh scripts/build-site.sh         # copy into docs/
-    node scripts/validate.mjs        # must print OK
-    git commit -am "data" && git push
+    sh scripts/build-site.sh
+    node scripts/validate.mjs
+
+## Deployment
+
+GitHub Pages serves the docs/ directory from main. After any data change:
+
+    sh scripts/build-site.sh
+    node scripts/validate.mjs
+    git commit -am "data: rebuild"
+    git push
+
+## Roadmap
+
+- Split the 43 long-distance superroutes into stage-sized routes.
+- Offline mode: cache the catalogue and GPX for saved trails.
+- Outdoors basemap with hillshade instead of plain OSM raster.
+- Native Android recorder: background GPS, offline maps, and Health Connect export so hikes appear in Samsung Health.
+- Trail reviews and photos once there are users to write them.
+
+## Known limitations
+
+- Elevation is sampled at roughly 50 points per route, so climb is approximate.
+- County labels come from the nearest county centroid; border trails can be mislabelled.
+- Browser recording pauses when the tab is backgrounded or the screen locks.
+- Save state is per-browser localStorage, not synced across devices.
+- Long-distance routes (Ulster Way, 1,789 km) are single OSM relations; "Day hikes only" hides them.
 

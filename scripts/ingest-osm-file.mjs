@@ -15,9 +15,10 @@ const attr = (tag, name) => {
   const m = tag.match(new RegExp(name + '="([^"]*)"'));
   return m ? m[1] : undefined;
 };
+const dec = (s) => typeof s === 'string' ? s.replace(/&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&amp;/g, '&') : s;
 const tagsOf = (block) => {
   const tags = {};
-  for (const t of block.matchAll(/<tag\b([^>]*)\/>/g)) tags[attr(t[1], 'k')] = attr(t[1], 'v');
+  for (const t of block.matchAll(/<tag\b([^>]*)\/>/g)) tags[attr(t[1], 'k')] = dec(attr(t[1], 'v'));
   return tags;
 };
 
