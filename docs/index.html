@@ -40,6 +40,8 @@ input[type=range]{flex:1;accent-color:#2f6b3a}
 .bar{height:4px;background:#e8eee4;border-radius:2px;margin-top:6px;overflow:hidden}
 .bar i{display:block;height:100%;background:#4a8a52}
 .foot{padding:7px 14px;border-top:1px solid #dde5d8;font-size:11px;color:#5b6b56}
+.basbtn{border:0;background:#fff;padding:6px 10px;font-size:12px;cursor:pointer}
+.basbtn.on{background:#2f6b3a;color:#fff}
 .place{display:flex;gap:6px;margin-top:6px}
 .place input{flex:1;padding:8px 10px;border:1px solid #cdd8c7;border-radius:9px;font-size:14px}
 .ico{background:none;border:0;font-size:16px;cursor:pointer;padding:2px 4px;line-height:1}
@@ -90,7 +92,7 @@ input[type=range]{flex:1;accent-color:#2f6b3a}
     </header>
     <div id="filters"></div>
     <div id="list"></div>
-    <div class="foot">build 17 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
+    <div class="foot">build 18 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
   </aside>
   <div id="map"></div>
   <div id="detail" hidden></div>
@@ -107,6 +109,10 @@ map = new maplibregl.Map({
 });
 map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
 map.addControl(new maplibregl.GeolocateControl({ positionOptions: { enableHighAccuracy: true }, trackUserLocation: true }), 'top-right');
+map.addSource('topo', { type: 'raster', tiles: ['https://a.tile.opentopomap.org/{z}/{x}/{y}.png', 'https://b.tile.opentopomap.org/{z}/{x}/{y}.png', 'https://c.tile.opentopomap.org/{z}/{x}/{y}.png'], tileSize: 256, maxzoom: 17, attribution: '© OpenTopoMap (CC-BY-SA)' });
+map.addLayer({ id: 'topo', type: 'raster', source: 'topo', layout: { visibility: 'none' } }, 'osm');
+const BaseSwitcher = { onAdd(m){ const d = document.createElement('div'); d.className = 'maplibregl-ctrl maplibregl-ctrl-group'; d.innerHTML = '<button class="basbtn on" data-b="osm">Map</button><button class="basbtn" data-b="topo">Topo</button>'; d.onclick = (e) => { const b = e.target.closest('[data-b]'); if (!b) return; for (const x of d.querySelectorAll('.basbtn')) x.classList.toggle('on', x === b); const topo = b.dataset.b === 'topo'; m.setLayoutProperty('topo', 'visibility', topo ? 'visible' : 'none'); m.setLayoutProperty('osm', 'visibility', topo ? 'none' : 'visible'); }; m.getContainer().appendChild(d); return d; }, onRemove(){} };
+map.addControl(BaseSwitcher, 'top-left');
 } catch (e) { console.warn('map init failed', e); }
 
 let tracks = [], selected = null, allFeatures = [], byId = {};
