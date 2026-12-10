@@ -39,12 +39,14 @@ The app is one page and a data directory:
     web/index.html              single-page app (vanilla JS + MapLibre GL)
     data/index.json             trail metadata, 961 records
     data/routes.geojson         simplified geometry for the map layer
+    data/photos.json            cached Wikimedia Commons thumbnails (499 trails)
     data/gpx/<id>-<slug>.gpx    one file per route
 
 Build pipeline (Node, plus osmium-tool):
 
     scripts/build-national.sh          Geofabrik extract -> filter -> resolve members -> ingest
     scripts/enrich-national.mjs        elevation + difficulty, rate-limited to 1 req/s
+    scripts/build-photos.mjs           cache Commons photos near each trailhead
     scripts/build-routes-geojson.mjs   simplify geometry for the map
     scripts/build-site.sh              assemble the docs/ publish root
     scripts/validate.mjs               schema, GPX and geometry checks (exit 1 on failure)
