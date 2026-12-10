@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="cache-control" content="no-store">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2f6b3a">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
 <title>Trailhound</title>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
 <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
@@ -26,6 +29,9 @@ h1{margin:0;font-size:19px;letter-spacing:-.02em}
 input[type=range]{flex:1;accent-color:#2f6b3a}
 #list{flex:1;overflow:auto;min-height:0}
 .card{padding:10px 14px;border-bottom:1px solid #eef2ea;cursor:pointer}
+.crow{display:flex;gap:10px;align-items:flex-start}
+.cthumb{width:66px;height:66px;border-radius:9px;object-fit:cover;flex:0 0 66px;background:#eef2ea}
+.cmain{flex:1;min-width:0}
 .card.sel{background:#e9f3e5}
 .row{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
 .name{font-weight:600;font-size:14px}
@@ -44,6 +50,19 @@ input[type=range]{flex:1;accent-color:#2f6b3a}
 .basbtn.on{background:#2f6b3a;color:#fff}
 #fbar{display:none;gap:6px;padding:8px 14px 10px;overflow:auto}
 #fbar .chip{white-space:nowrap}
+#viewtoggle{display:none}
+#carousel{display:none}
+.ccard{flex:0 0 240px;background:#fff;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.18);overflow:hidden;cursor:pointer}
+.ccard img{width:100%;height:100px;object-fit:cover;display:block}
+.ccard .cb{padding:8px 10px}
+.ccard .cn{font-weight:600;font-size:13.5px}
+.ccard .cm{font-size:11.5px;color:#5b6b56;margin-top:2px}
+@media(max-width:760px){
+  #viewtoggle{display:inline-block}
+  body.mapexpand #side{display:none}
+  body.mapexpand #map{position:fixed;inset:0;height:auto;z-index:5}
+  body.mapexpand #carousel{display:flex;position:fixed;left:0;right:0;bottom:0;gap:8px;overflow-x:auto;padding:12px;z-index:6}
+}
 .ico{background:none;border:0;font-size:16px;cursor:pointer;padding:2px 4px;line-height:1}
 .stars{font-size:20px;letter-spacing:2px;cursor:pointer;user-select:none}
 .stars span{color:#cfd8c9}
@@ -95,12 +114,15 @@ input[type=range]{flex:1;accent-color:#2f6b3a}
       <button class="chip" id="fbtn">Filters</button>
       <button class="chip" id="qsaved">Saved</button>
       <button class="chip" id="qnear">Near me</button>
+      <button class="chip" id="viewtoggle">Map</button>
+      <button class="chip" id="installbtn" hidden>Install</button>
     </div>
     <div id="filters"></div>
     <div id="list"></div>
-    <div class="foot">build 19 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
+    <div class="foot">build 20 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
   </aside>
   <div id="map"></div>
+  <div id="carousel"></div>
   <div id="detail" hidden></div>
   <div id="rec" hidden><div><div class="num" id="recDist">0.00 km</div><div class="lbl">distance</div></div><div><div class="num" id="recTime">0:00</div><div class="lbl">moving time</div></div><div><div class="num" id="recAcc">–</div><div class="lbl">gps ±m</div></div><button id="recStop">Finish</button></div>
 </div>
@@ -121,7 +143,9 @@ const BaseSwitcher = { onAdd(m){ const d = document.createElement('div'); d.clas
 map.addControl(BaseSwitcher, 'top-left');
 } catch (e) { console.warn('map init failed', e); }
 
-let tracks = [], selected = null, allFeatures = [], byId = {};
+let tracks = [], selected = null, allFeatures = [], byId = {}, photos = {};
+const esc = (s) => String(s || '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function photoFor(id){ return photos[id] && photos[id][0] ? photos[id][0].thumb : null; }
 const LS = 'trailhound:v1';
 let mine = {};
 try { mine = JSON.parse(localStorage.getItem(LS) || '{}'); } catch (e) { mine = {}; }
@@ -133,7 +157,7 @@ function toggleSave(id){ if (mine.saved[id]) delete mine.saved[id]; else mine.sa
 function toggleDone(id){ if (mine.done[id]) delete mine.done[id]; else mine.done[id] = Date.now(); persist(); }
 const F = { diff: new Set(), route: new Set(), feat: new Set(), paved: false, dog: false, my: null, dayOnly: false };
 const LIMITS = { km: 100, up: 1000 };
-const state = { km: 100, up: 1000, maxDist: 0, pos: null, county: '', sort: 'name', shown: 60 }; const PAGE = 60;
+const state = { km: 100, up: 1000, maxDist: 0, pos: null, county: '', sort: 'name', shown: 60, view: 'list' }; const PAGE = 60;
 const NAMES = { forest:'Forest', lake:'Lake', river:'River', waterfall:'Waterfall', views:'Views', beach:'Beach', cave:'Cave', historic:'Historic', pub:'Pub', park:'Park', hot_spring:'Hot springs' };
 
 window.onerror = (m, s, l, c, e) => { document.getElementById('count').textContent = 'JS error: ' + m + ' @' + l + ':' + c; };
@@ -142,9 +166,12 @@ window.addEventListener('unhandledrejection', ev => { document.getElementById('c
 fetch('data/index.json?v=' + Date.now()).then(r => r.json()).then(d => {
   tracks = d.tracks;
   byId = {}; for (const t of tracks) byId[t.id] = t;
+  fetch('data/photos.json?v=' + Date.now()).then(r => r.json()).then(p => { photos = p.byId || {}; render(); }).catch(() => {});
   loadRoutes();
-  state.km = Math.ceil(Math.max(...tracks.map(t => t.distance_km)));
-  state.up = Math.ceil(Math.max(...tracks.map(t => t.elevation_gain_m || 0)) / 50) * 50;
+  state.kmMax = Math.ceil(Math.max(...tracks.map(t => t.distance_km)));
+  state.upMax = Math.ceil(Math.max(...tracks.map(t => t.elevation_gain_m || 0)) / 50) * 50;
+  state.km = state.kmMax;
+  state.up = state.upMax;
   build();
   render();
 }).catch(e => { document.getElementById('count').textContent = 'Load failed: ' + e.message; });
@@ -275,6 +302,38 @@ document.getElementById('list').addEventListener('scroll', (e) => {
   if (el.scrollTop + el.clientHeight >= el.scrollHeight - 400) loadMore();
 }, { passive: true });
 
+function clearFilters(){
+  F.diff.clear(); F.route.clear(); F.feat.clear();
+  F.paved = false; F.dog = false; F.dayOnly = false; F.my = null;
+  state.county = ''; state.maxDist = 0;
+  state.km = state.kmMax || 100; state.up = state.upMax || 1000;
+  state.shown = PAGE;
+  document.getElementById('q').value = '';
+  build(); render();
+}
+
+function setView(v){
+  state.view = v;
+  document.body.classList.toggle('mapexpand', v === 'map');
+  const b = document.getElementById('viewtoggle');
+  if (b) b.textContent = v === 'map' ? 'List' : 'Map';
+  if (map) setTimeout(() => map.resize(), 80);
+  render();
+}
+
+function populateCarousel(list){
+  const c = document.getElementById('carousel');
+  if (!c) return;
+  if (state.view !== 'map') { c.innerHTML = ''; return; }
+  c.innerHTML = list.slice(0, 40).map((t) => {
+    const ph = photoFor(t.id);
+    return '<div class="ccard" data-id="' + t.id + '">' +
+      (ph ? '<img src="' + ph + '" loading="lazy" alt="">' : '') +
+      '<div class="cb"><div class="cn">' + esc(t.name) + '</div>' +
+      '<div class="cm">' + t.distance_km + ' km · +' + (t.elevation_gain_m || 0) + ' m · ' + (t.difficulty || '') + '</div></div></div>';
+  }).join('');
+}
+
 function distTo(t){
   if (!state.pos) return null;
   const R = 6371, rad = d => d * Math.PI / 180;
@@ -330,24 +389,41 @@ function render(){
   else list.sort((a, b) => (a.name || '').localeCompare(b.name || ''));
   document.getElementById('count').textContent = list.length + ' trails' + (state.originLabel ? ' near ' + state.originLabel : '');
   lastCount = list.length;
+  populateCarousel(list);
   const fb = document.getElementById('fbtn');
   if (fb) { const n = activeFilters(); fb.textContent = n ? 'Filters · ' + n : 'Filters'; fb.classList.toggle('on', n > 0); }
   const sv = document.getElementById('qsaved');
   if (sv) sv.classList.toggle('on', F.my === 'saved');
   const el = document.getElementById('list');
-  el.innerHTML = list.length ? '' : '<div style="padding:20px;color:#5b6b56">Nothing matches. Loosen a filter.</div>';
+  el.innerHTML = '';
+  if (!list.length) {
+    const q = document.getElementById('q').value.trim();
+    let msg, hint = '';
+    if (q) { msg = 'No trails match "' + q + '"'; hint = 'Press Enter to search that as a place, or '; }
+    else if (F.my === 'saved') { msg = 'Nothing saved yet'; hint = 'Tap the heart on a trail to save it. '; }
+    else if (F.my === 'done') { msg = 'No completed trails match'; hint = ''; }
+    else if (state.maxDist) { msg = 'Nothing within ' + state.maxDist + ' km'; hint = 'Try a wider radius. '; }
+    else { msg = 'No trails match these filters'; hint = ''; }
+    const box = document.createElement('div');
+    box.style.cssText = 'padding:24px 18px;color:#5b6b56;font-size:13.5px;line-height:1.5';
+    box.innerHTML = '<div style="font-weight:600;color:#16220f;font-size:15px;margin-bottom:4px">' + msg + '</div>' +
+      hint + '<button class="btn" id="clearf" style="margin-top:10px">Clear filters</button>';
+    el.appendChild(box);
+    document.getElementById('clearf').onclick = clearFilters;
+    return;
+  }
   const page = list.slice(0, state.shown);
   for (const t of page){
     const c = document.createElement('div');
     c.className = 'card' + (selected === t.id ? ' sel' : '');
-    const tags = '';
+    const ph = photoFor(t.id);
     c.innerHTML =
+      '<div class="crow">' + (ph ? '<img class="cthumb" src="' + ph + '" loading="lazy" alt="">' : '') + '<div class="cmain">' +
       '<div class="row"><div class="name">' + (t.name || 'Unnamed route') + '</div><div style="display:flex;gap:4px;align-items:center">' +
       (t.difficulty ? '<div class="badge b-' + t.difficulty + '">' + t.difficulty + '</div>' : '') +
       '<button class="ico" data-save="' + t.id + '" title="Save">' + (isSaved(t.id) ? '♥' : '♡') + '</button></div></div>' +
       '<div class="meta">' + t.distance_km + ' km · ' + (t.elevation_gain_m != null ? '+' + t.elevation_gain_m + ' m' : 'elev n/a') + ' · ' + Math.round(t.wooded_share * 100) + '% wooded · ' + t.route_type.replace(/-/g, ' ') + (t.county ? ' · ' + t.county : '') + (t.long_distance ? ' · long-distance' : '') + (distTo(t) !== null ? ' · ' + distTo(t).toFixed(1) + ' km away' : '') + '</div>' +
-      '<div class="tags">' + tags + '</div>' +
-      '<div class="bar"><i style="width:' + Math.round(t.wooded_share * 100) + '%"></i></div>';
+      '<div class="bar"><i style="width:' + Math.round(t.wooded_share * 100) + '%"></i></div></div></div>';
     c.onclick = () => openDetail(t);
     el.appendChild(c);
   }
@@ -548,6 +624,28 @@ document.getElementById('q').addEventListener('input', () => { state.shown = PAG
 document.getElementById('fbtn').onclick = () => { document.getElementById('filters').classList.toggle('open'); };
 document.getElementById('qsaved').onclick = () => { F.my = F.my === 'saved' ? null : 'saved'; build(); render(); };
 document.getElementById('qnear').onclick = locate;
+let deferredPrompt = null;
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredPrompt = e;
+  const b = document.getElementById('installbtn');
+  if (b) b.hidden = false;
+});
+document.getElementById('installbtn').onclick = async () => {
+  if (!deferredPrompt) return;
+  deferredPrompt.prompt();
+  await deferredPrompt.userChoice.catch(() => {});
+  deferredPrompt = null;
+  document.getElementById('installbtn').hidden = true;
+};
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}
+document.getElementById('viewtoggle').onclick = () => setView(state.view === 'map' ? 'list' : 'map');
+document.getElementById('carousel').addEventListener('click', (e) => {
+  const c = e.target.closest('.ccard');
+  if (c && byId[c.dataset.id]) openDetail(byId[c.dataset.id]);
+});
 document.getElementById('q').addEventListener('keydown', (e) => {
   if (e.key !== 'Enter') return;
   const q = e.target.value.trim().toLowerCase();
