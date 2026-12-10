@@ -119,7 +119,7 @@ input[type=range]{flex:1;accent-color:#2f6b3a}
     </div>
     <div id="filters"></div>
     <div id="list"></div>
-    <div class="foot">build 20 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
+    <div class="foot">build 21 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
   </aside>
   <div id="map"></div>
   <div id="carousel"></div>
@@ -157,7 +157,7 @@ function toggleSave(id){ if (mine.saved[id]) delete mine.saved[id]; else mine.sa
 function toggleDone(id){ if (mine.done[id]) delete mine.done[id]; else mine.done[id] = Date.now(); persist(); }
 const F = { diff: new Set(), route: new Set(), feat: new Set(), paved: false, dog: false, my: null, dayOnly: false };
 const LIMITS = { km: 100, up: 1000 };
-const state = { km: 100, up: 1000, maxDist: 0, pos: null, county: '', sort: 'name', shown: 60, view: 'list' }; const PAGE = 60;
+const state = { km: 100, up: 1000, maxDist: 0, pos: null, county: '', sort: 'dist', shown: 60, view: 'list' }; const PAGE = 60;
 const NAMES = { forest:'Forest', lake:'Lake', river:'River', waterfall:'Waterfall', views:'Views', beach:'Beach', cave:'Cave', historic:'Historic', pub:'Pub', park:'Park', hot_spring:'Hot springs' };
 
 window.onerror = (m, s, l, c, e) => { document.getElementById('count').textContent = 'JS error: ' + m + ' @' + l + ':' + c; };
@@ -228,6 +228,7 @@ async function goPlace(){
     if (!j.length) { c.textContent = 'place not found: ' + q; return; }
     state.pos = [+j[0].lat, +j[0].lon];
     state.originLabel = (j[0].display_name || q).split(',')[0];
+    state.sort = 'dist';
     if (map) map.flyTo({ center: [state.pos[1], state.pos[0]], zoom: 11 });
     build(); render();
   } catch (e) { c.textContent = 'place lookup failed'; }
@@ -263,7 +264,7 @@ function build(){
   const hasDiff = tracks.some(t => t.difficulty);
   document.getElementById('filters').innerHTML =
     sec('Distance from you', '<div class="chips"><button class="chip" id="locbtn">Use my location</button>' + [[10,'<10 km'],[25,'<25 km'],[50,'<50 km'],[100,'<100 km']].map(x => '<button class="chip' + (state.maxDist === x[0] ? ' on' : '') + '" data-k="dist" data-v="' + x[0] + '">' + x[1] + '</button>').join('') + '</div>') +
-    sec('Area and order', '<div class="range" style="gap:6px"><select id="county" style="flex:1;padding:6px;border:1px solid #cdd8c7;border-radius:8px"><option value="">All counties</option>' + counties.map(c => '<option' + (state.county === c ? ' selected' : '') + '>' + c + '</option>').join('') + '</select><select id="sort" style="flex:1;padding:6px;border:1px solid #cdd8c7;border-radius:8px">' + [['name','A–Z'],['len','Longest'],['up','Most climb'],['dist','Nearest']].map(x => '<option value="' + x[0] + '"' + (state.sort === x[0] ? ' selected' : '') + '>' + x[1] + '</option>').join('') + '</select></div>') +
+    sec('Area and order', '<div class="range" style="gap:6px"><select id="county" style="flex:1;padding:6px;border:1px solid #cdd8c7;border-radius:8px"><option value="">All counties</option>' + counties.map(c => '<option' + (state.county === c ? ' selected' : '') + '>' + c + '</option>').join('') + '</select><select id="sort" style="flex:1;padding:6px;border:1px solid #cdd8c7;border-radius:8px">' + [['dist','Nearest'],['name','A–Z'],['len','Longest'],['up','Most climb']].map(x => '<option value="' + x[0] + '"' + (state.sort === x[0] ? ' selected' : '') + '>' + x[1] + '</option>').join('') + '</select></div>') +
     (hasDiff ? sec('Difficulty', '<div class="chips">' + ['easy','moderate','hard','strenuous'].map(d => chip('diff', d, d[0].toUpperCase() + d.slice(1))).join('') + '</div>') : sec('Difficulty', '<div class="meta">waiting for elevation data</div>')) +
     sec('Route type', '<div class="chips">' + [['loop','Loop'],['out-and-back','Out & back'],['point-to-point','Point to point']].map(x => chip('route', x[0], x[1])).join('') + '</div>') +
     sec('Length up to <span id="kmv">' + state.km + '</span> km', '<div class="range"><input type="range" id="km" min="1" max="' + state.km + '" value="' + state.km + '"></div>') +
@@ -350,6 +351,7 @@ function locate(){
     p => {
       state.pos = [p.coords.latitude, p.coords.longitude];
       state.originLabel = 'your location';
+      state.sort = 'dist';
       if (map) map.flyTo({ center: [state.pos[1], state.pos[0]], zoom: 11 });
       build(); render();
     },
@@ -387,7 +389,7 @@ function render(){
   else if (s === 'len') list.sort((a, b) => b.distance_km - a.distance_km);
   else if (s === 'up') list.sort((a, b) => (b.elevation_gain_m || -1) - (a.elevation_gain_m || -1));
   else list.sort((a, b) => (a.name || '').localeCompare(b.name || ''));
-  document.getElementById('count').textContent = list.length + ' trails' + (state.originLabel ? ' near ' + state.originLabel : '');
+  document.getElementById('count').textContent = list.length + ' trails' + (state.originLabel ? ' near ' + state.originLabel : (state.sort === 'dist' ? ' · allow location for nearest' : ''));
   lastCount = list.length;
   populateCarousel(list);
   const fb = document.getElementById('fbtn');
