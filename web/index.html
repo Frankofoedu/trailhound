@@ -119,7 +119,7 @@ input[type=range]{flex:1;accent-color:#2f6b3a}
     </div>
     <div id="filters"></div>
     <div id="list"></div>
-    <div class="foot">build 21 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
+    <div class="foot">build 22 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
   </aside>
   <div id="map"></div>
   <div id="carousel"></div>
@@ -389,7 +389,7 @@ function render(){
   else if (s === 'len') list.sort((a, b) => b.distance_km - a.distance_km);
   else if (s === 'up') list.sort((a, b) => (b.elevation_gain_m || -1) - (a.elevation_gain_m || -1));
   else list.sort((a, b) => (a.name || '').localeCompare(b.name || ''));
-  document.getElementById('count').textContent = list.length + ' trails' + (state.originLabel ? ' near ' + state.originLabel : (state.sort === 'dist' ? ' · allow location for nearest' : ''));
+  document.getElementById('count').textContent = list.length + ' trails' + (state.originLabel ? ' near ' + state.originLabel + ' · straight-line' : (state.sort === 'dist' ? ' · allow location for nearest' : ''));
   lastCount = list.length;
   populateCarousel(list);
   const fb = document.getElementById('fbtn');
@@ -499,7 +499,7 @@ function openDetail(t){
 '<div id="dphotos"></div>' +
     '<div class="dsec">Features</div>' +
     '<div class="tags">' + (t.features.length ? t.features.map(f => '<span class="tag">' + (NAMES[f] || f) + '</span>').join('') : '<span class="meta">none detected</span>') + '</div>' +
-    '<div class="dnote">Directions opens Google Maps to the trailhead. Start hike records your GPS here and saves a GPX when you finish — no download needed. Keep this tab open and the screen on: mobile browsers pause GPS when backgrounded. For a guaranteed all-day recording you need the native app.</div>';
+    '<div class="dnote">Distance is straight-line, not driving. Directions opens Google Maps to the trailhead. Start hike records your GPS here and saves a GPX when you finish — no download needed. Keep this tab open and the screen on: mobile browsers pause GPS when backgrounded. For a guaranteed all-day recording you need the native app.</div>';
   d.hidden = false;
   document.getElementById('dclose').onclick = () => { d.hidden = true; };
   document.getElementById('drec').onclick = () => startRec(t);
