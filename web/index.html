@@ -42,8 +42,8 @@ input[type=range]{flex:1;accent-color:#2f6b3a}
 .foot{padding:7px 14px;border-top:1px solid #dde5d8;font-size:11px;color:#5b6b56}
 .basbtn{border:0;background:#fff;padding:6px 10px;font-size:12px;cursor:pointer}
 .basbtn.on{background:#2f6b3a;color:#fff}
-.place{display:flex;gap:6px;margin-top:6px}
-.place input{flex:1;padding:8px 10px;border:1px solid #cdd8c7;border-radius:9px;font-size:14px}
+#fbar{display:none;gap:6px;padding:8px 14px 10px;overflow:auto}
+#fbar .chip{white-space:nowrap}
 .ico{background:none;border:0;font-size:16px;cursor:pointer;padding:2px 4px;line-height:1}
 .stars{font-size:20px;letter-spacing:2px;cursor:pointer;user-select:none}
 .stars span{color:#cfd8c9}
@@ -76,7 +76,9 @@ input[type=range]{flex:1;accent-color:#2f6b3a}
   #app{display:flex;flex-direction:column;height:auto;min-height:100%}
   #side{width:100%;max-width:none;border:0;min-height:0}
   #map{height:46vh;order:-1;flex:none}
-  #filters{max-height:none;overflow:visible}
+  #fbar{display:flex}
+  #filters{display:none;max-height:none;overflow:visible;padding-bottom:10px;border-bottom:1px solid #eef2ea}
+  #filters.open{display:block}
   #list{flex:none;overflow:visible;max-height:none;min-height:0}
 }
 </style>
@@ -87,12 +89,16 @@ input[type=range]{flex:1;accent-color:#2f6b3a}
     <header>
       <h1>Trailhound</h1>
       <div class="sub" id="count">loading…</div>
-      <input id="q" placeholder="Search trail name" autocomplete="off">
-<div class="place"><input id="place" placeholder="Go to a place, e.g. Killarney" autocomplete="off"><button id="goplace" class="chip">Go</button></div>
+      <input id="q" placeholder="Search trails or a place" autocomplete="off">
     </header>
+    <div id="fbar">
+      <button class="chip" id="fbtn">Filters</button>
+      <button class="chip" id="qsaved">Saved</button>
+      <button class="chip" id="qnear">Near me</button>
+    </div>
     <div id="filters"></div>
     <div id="list"></div>
-    <div class="foot">build 18 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
+    <div class="foot">build 19 · OSM © OpenStreetMap contributors (ODbL) · elevation EU-DEM 25m</div>
   </aside>
   <div id="map"></div>
   <div id="detail" hidden></div>
@@ -185,7 +191,7 @@ async function loadRoutes(){
 }
 
 async function goPlace(){
-  const q = document.getElementById('place').value.trim();
+  const q = document.getElementById('q').value.trim();
   if (!q) return;
   const c = document.getElementById('count');
   c.textContent = 'searching ' + q + '…';
@@ -249,6 +255,26 @@ sec('Access', '<div class="chips"><button class="chip' + (F.dayOnly ? ' on' : ''
   if (up) up.oninput = () => { state.up = +up.value; document.getElementById('upv').textContent = up.value; state.shown = PAGE; render(); };
 }
 
+let lastCount = 0, morePending = false;
+function activeFilters(){
+  return F.diff.size + F.route.size + F.feat.size + (F.paved ? 1 : 0) + (F.dog ? 1 : 0) + (F.dayOnly ? 1 : 0) + (F.my && F.my !== 'saved' ? 1 : 0) + (state.county ? 1 : 0) + (state.maxDist ? 1 : 0);
+}
+function loadMore(){
+  if (morePending || state.shown >= lastCount) return;
+  morePending = true;
+  state.shown += PAGE;
+  render();
+  setTimeout(() => { morePending = false; }, 250);
+}
+window.addEventListener('scroll', () => {
+  if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 700) loadMore();
+}, { passive: true });
+
+document.getElementById('list').addEventListener('scroll', (e) => {
+  const el = e.target;
+  if (el.scrollTop + el.clientHeight >= el.scrollHeight - 400) loadMore();
+}, { passive: true });
+
 function distTo(t){
   if (!state.pos) return null;
   const R = 6371, rad = d => d * Math.PI / 180;
@@ -303,13 +329,18 @@ function render(){
   else if (s === 'up') list.sort((a, b) => (b.elevation_gain_m || -1) - (a.elevation_gain_m || -1));
   else list.sort((a, b) => (a.name || '').localeCompare(b.name || ''));
   document.getElementById('count').textContent = list.length + ' trails' + (state.originLabel ? ' near ' + state.originLabel : '');
+  lastCount = list.length;
+  const fb = document.getElementById('fbtn');
+  if (fb) { const n = activeFilters(); fb.textContent = n ? 'Filters · ' + n : 'Filters'; fb.classList.toggle('on', n > 0); }
+  const sv = document.getElementById('qsaved');
+  if (sv) sv.classList.toggle('on', F.my === 'saved');
   const el = document.getElementById('list');
   el.innerHTML = list.length ? '' : '<div style="padding:20px;color:#5b6b56">Nothing matches. Loosen a filter.</div>';
   const page = list.slice(0, state.shown);
   for (const t of page){
     const c = document.createElement('div');
     c.className = 'card' + (selected === t.id ? ' sel' : '');
-    const tags = t.features.slice(0, 6).map(f => '<span class="tag">' + (NAMES[f] || f) + '</span>').join('');
+    const tags = '';
     c.innerHTML =
       '<div class="row"><div class="name">' + (t.name || 'Unnamed route') + '</div><div style="display:flex;gap:4px;align-items:center">' +
       (t.difficulty ? '<div class="badge b-' + t.difficulty + '">' + t.difficulty + '</div>' : '') +
@@ -514,8 +545,16 @@ document.getElementById('list').addEventListener('click', (e) => {
   render();
 });
 document.getElementById('q').addEventListener('input', () => { state.shown = PAGE; render(); });
-document.getElementById('goplace').onclick = goPlace;
-document.getElementById('place').addEventListener('keydown', e => { if (e.key === 'Enter') goPlace(); });
+document.getElementById('fbtn').onclick = () => { document.getElementById('filters').classList.toggle('open'); };
+document.getElementById('qsaved').onclick = () => { F.my = F.my === 'saved' ? null : 'saved'; build(); render(); };
+document.getElementById('qnear').onclick = locate;
+document.getElementById('q').addEventListener('keydown', (e) => {
+  if (e.key !== 'Enter') return;
+  const q = e.target.value.trim().toLowerCase();
+  if (!q) return;
+  const exact = tracks.some(t => (t.name || '').toLowerCase() === q);
+  if (!exact) goPlace();
+});
 </script>
 </body>
 </html>
