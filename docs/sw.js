@@ -1,4 +1,4 @@
-const V = 'th-3';
+const V = 'th-4';
 const SHELL = ['./','./index.html','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./data/index.json','./data/routes.geojson','./data/photos.json'];
 
 self.addEventListener('install', (e) => {
